@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-11-30T06:23:58.107Z",
+  "backed_up_at": "2026-11-30T06:30:24.143Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -22432,6 +22432,23 @@
       "remarks": "",
       "next_followup_date": "2026-12-01",
       "location": "Sunderchak",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1603,
+      "visit_date": "2026-11-30",
+      "agent_id": "AGT-2064",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Bharat bhushan ",
+      "mobile": "+91 99153 30310",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-01",
+      "location": "sunderchak ",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
