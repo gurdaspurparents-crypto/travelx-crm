@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-11-30T06:53:58.111Z",
+  "backed_up_at": "2026-11-30T07:00:53.045Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -22449,6 +22449,23 @@
       "remarks": "",
       "next_followup_date": "2026-12-01",
       "location": "sunderchak ",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1604,
+      "visit_date": "2026-11-30",
+      "agent_id": "AGT-1802",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr. Jaswinder singh",
+      "mobile": "9988660137",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Forex\",\"International Flight\",\"Hotel Booking\",\"Bus Booking\",\"Tour Packages\",\"Travel Insurance\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-01",
+      "location": "Sunderchak",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
