@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-11-30T07:10:47.935Z",
+  "backed_up_at": "2026-11-30T07:11:06.639Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -3649,11 +3649,11 @@
       "city": "Naranwali",
       "area": "Main Market",
       "agent_type": "Retail Travel Agent",
-      "stage": "Active",
+      "stage": "Dormant",
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-09-01",
-      "payment_terms": "Not Discussed"
+      "payment_terms": "After Booking / Credit"
     },
     {
       "id": "AGT-1917",
@@ -60286,6 +60286,21 @@
       "remarks": "",
       "next_followup_date": "2026-12-01",
       "payment_terms": "Advance Payment"
+    },
+    {
+      "id": 3640,
+      "call_date": "2026-11-18",
+      "agent_id": "AGT-1916",
+      "visit_id": 1377,
+      "executive_name": "Simranjit Kaur",
+      "is_connected": 1,
+      "services_discussed": "[\"Domestic Flight\",\"Tour Packages\"]",
+      "agent_requirement": "",
+      "interest_level": "Interested / Warm",
+      "call_result": "Interested",
+      "remarks": "",
+      "next_followup_date": "2026-12-01",
+      "payment_terms": "After Booking / Credit"
     }
   ],
   "queries": [
