@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-11-30T10:31:40.965Z",
+  "backed_up_at": "2026-11-30T10:31:52.684Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -22681,6 +22681,23 @@
       "executive_name": "Bikramjit Singh",
       "person_met": "Mr.davinder singh",
       "mobile": "7889029998",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-01",
+      "location": "Sarna",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1618,
+      "visit_date": "2026-11-30",
+      "agent_id": "AGT-1958",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr Daljit ",
+      "mobile": "9988935703",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
       "response_level": "Interested / Warm",
