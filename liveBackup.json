@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-11-30T10:33:55.887Z",
+  "backed_up_at": "2026-11-30T10:34:16.295Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -74390,6 +74390,26 @@
       "agent_id": "AGT-1038",
       "product": "International Flight",
       "query_details": "SVO-DEL",
+      "travel_date": "2026-12-15",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-01",
+      "status": "New",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": null,
+      "rejection_remarks": null
+    },
+    {
+      "id": "QRY-5780",
+      "query_date": "2026-11-30",
+      "agent_id": "AGT-1110",
+      "product": "International Flight",
+      "query_details": "DEL-LIS",
       "travel_date": "2026-12-15",
       "pax_details": "2 Adults",
       "estimated_value": 0,
