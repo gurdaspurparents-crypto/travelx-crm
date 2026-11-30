@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-11-30T10:32:41.932Z",
+  "backed_up_at": "2026-11-30T10:32:53.214Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -74350,6 +74350,26 @@
       "agent_id": "AGT-1148",
       "product": "International Flight",
       "query_details": "ZAG-DEL",
+      "travel_date": "2026-12-15",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-01",
+      "status": "New",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": null,
+      "rejection_remarks": null
+    },
+    {
+      "id": "QRY-5777",
+      "query_date": "2026-11-30",
+      "agent_id": "AGT-1481",
+      "product": "International Flight",
+      "query_details": "SHJ-ATQ",
       "travel_date": "2026-12-15",
       "pax_details": "2 Adults",
       "estimated_value": 0,
