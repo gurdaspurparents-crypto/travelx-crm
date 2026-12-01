@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-01T07:10:51.527Z",
+  "backed_up_at": "2026-12-01T07:11:20.710Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -22819,6 +22819,23 @@
       "mobile": "9646622799",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\",\"Travel Insurance\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-02",
+      "location": "Behrampur",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1626,
+      "visit_date": "2026-12-01",
+      "agent_id": "AGT-1038",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr.jatin",
+      "mobile": "98777 94609",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\",\"Tour Packages\",\"Travel Insurance\"]",
       "response_level": "Interested / Warm",
       "remarks": "",
       "next_followup_date": "2026-12-02",
