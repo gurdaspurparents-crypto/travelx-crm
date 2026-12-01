@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-01T10:29:59.969Z",
+  "backed_up_at": "2026-12-01T10:30:13.084Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -23018,6 +23018,23 @@
       "executive_name": "Bikramjit Singh",
       "person_met": "prince ",
       "mobile": "7710452582",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-02",
+      "location": "taragarh",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1637,
+      "visit_date": "2026-12-01",
+      "agent_id": "AGT-2043",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "chadan",
+      "mobile": "8288024613",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
       "response_level": "Interested / Warm",
