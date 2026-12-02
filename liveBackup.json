@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-02T10:52:10.546Z",
+  "backed_up_at": "2026-12-02T10:52:22.935Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -23258,6 +23258,23 @@
       "mobile": "+91 85280 00406",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-03",
+      "location": "Dera Baba Nanak",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1651,
+      "visit_date": "2026-12-02",
+      "agent_id": "AGT-2003",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "sukhchain singh ",
+      "mobile": "+91 98555 15312",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\"]",
       "response_level": "Interested / Warm",
       "remarks": "",
       "next_followup_date": "2026-12-03",
