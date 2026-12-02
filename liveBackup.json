@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-02T05:51:37.214Z",
+  "backed_up_at": "2026-12-02T06:19:18.553Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -23092,6 +23092,23 @@
       "remarks": "",
       "next_followup_date": "2026-12-02",
       "location": "keshopur",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1641,
+      "visit_date": "2026-12-02",
+      "agent_id": "AGT-2000",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr pawan",
+      "mobile": "87270 60390",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-03",
+      "location": "Dera Baba Nanak",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
