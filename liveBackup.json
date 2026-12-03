@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-03T10:47:32.807Z",
+  "backed_up_at": "2026-12-03T11:16:02.286Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -4209,7 +4209,7 @@
       "city": "Kalanour",
       "area": "Main Market",
       "agent_type": "Retail Travel Agent",
-      "stage": "Followup",
+      "stage": "QueryReceived",
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-09-15",
@@ -77163,6 +77163,26 @@
       "agent_id": "AGT-1771",
       "product": "International Flight",
       "query_details": "AUH-ATQ",
+      "travel_date": "2026-12-18",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-04",
+      "status": "New",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": null,
+      "rejection_remarks": null
+    },
+    {
+      "id": "QRY-5822",
+      "query_date": "2026-12-03",
+      "agent_id": "AGT-1990",
+      "product": "International Flight",
+      "query_details": "SHJ-ATQ",
       "travel_date": "2026-12-18",
       "pax_details": "2 Adults",
       "estimated_value": 0,
