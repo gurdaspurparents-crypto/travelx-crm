@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-03T08:47:32.796Z",
+  "backed_up_at": "2026-12-03T09:16:37.868Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -23466,6 +23466,23 @@
       "remarks": "",
       "next_followup_date": "2026-12-04",
       "location": "Hardochanni",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1663,
+      "visit_date": "2026-12-03",
+      "agent_id": "AGT-1227",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr. Daljit ",
+      "mobile": "7009149655",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Forex\",\"Hotel Booking\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-04",
+      "location": "Dorangla",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
