@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-03T06:30:34.563Z",
+  "backed_up_at": "2026-12-03T06:32:03.499Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -23364,6 +23364,23 @@
       "remarks": "",
       "next_followup_date": "2026-12-04",
       "location": "warsola",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1657,
+      "visit_date": "2026-12-03",
+      "agent_id": "AGT-1905",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "JUGAL SHARMA ",
+      "mobile": "7087171719",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Tour Packages\",\"Visa Services\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-04",
+      "location": "Warsola",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
