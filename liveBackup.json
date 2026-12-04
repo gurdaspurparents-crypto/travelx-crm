@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-04T10:00:33.459Z",
+  "backed_up_at": "2026-12-04T10:01:53.469Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -77671,6 +77671,26 @@
       "closing_employee": null,
       "rejection_reason": null,
       "rejection_remarks": null
+    },
+    {
+      "id": "QRY-5837",
+      "query_date": "2026-12-04",
+      "agent_id": "AGT-1920",
+      "product": "International Flight",
+      "query_details": "del-kwi",
+      "travel_date": "2026-12-19",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-05",
+      "status": "New",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": null,
+      "rejection_remarks": null
     }
   ],
   "field_trips": [
@@ -79441,6 +79461,11 @@
       "id": "QRY-5827",
       "entity_type": "query",
       "deleted_at": "2026-12-04 06:13:47"
+    },
+    {
+      "id": "QRY-5836",
+      "entity_type": "query",
+      "deleted_at": "2026-12-04 10:01:42"
     }
   ]
 }
