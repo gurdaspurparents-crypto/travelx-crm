@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-04T11:09:52.475Z",
+  "backed_up_at": "2026-12-04T11:10:21.829Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -5623,7 +5623,7 @@
       "city": "Dinanagar",
       "area": "Main Market",
       "agent_type": "Retail Travel Agent",
-      "stage": "Inactive",
+      "stage": "Visited",
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-12-04",
@@ -23934,6 +23934,23 @@
       "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
       "response_level": "Interested / Warm",
       "remarks": "",
+      "next_followup_date": "2026-12-05",
+      "location": "Dinanagar",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1689,
+      "visit_date": "2026-12-04",
+      "agent_id": "AGT-2115",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mukesh",
+      "mobile": "+91 94654 57620",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "New",
       "next_followup_date": "2026-12-05",
       "location": "Dinanagar",
       "gps_latitude": null,
