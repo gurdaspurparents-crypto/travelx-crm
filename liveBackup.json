@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-04T06:17:10.569Z",
+  "backed_up_at": "2026-12-04T06:24:41.232Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -23649,6 +23649,23 @@
       "mobile": "8847369704",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Bus Booking\",\"Forex\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-05",
+      "location": "Dinanagar",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1674,
+      "visit_date": "2026-12-04",
+      "agent_id": "AGT-1979",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "sandeep ",
+      "mobile": "+91 98151 44901",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
       "response_level": "Interested / Warm",
       "remarks": "",
       "next_followup_date": "2026-12-05",
