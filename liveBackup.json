@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-04T10:47:10.586Z",
+  "backed_up_at": "2026-12-04T11:09:52.475Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -5610,6 +5610,20 @@
       "area": "Main Market",
       "agent_type": "Retail Travel Agent",
       "stage": "Visited",
+      "assigned_marketing_exec": "Bikramjit Singh",
+      "assigned_telephonic_exec": "Simranjit Kaur",
+      "created_at": "2026-12-04",
+      "payment_terms": "Not Discussed"
+    },
+    {
+      "id": "AGT-2115",
+      "name": "Mukesh",
+      "company_name": "Baba shri chand travel ",
+      "mobile": "+91 94654 57620",
+      "city": "Dinanagar",
+      "area": "Main Market",
+      "agent_type": "Retail Travel Agent",
+      "stage": "Inactive",
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-12-04",
