@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-05T06:38:12.251Z",
+  "backed_up_at": "2026-12-05T06:51:57.250Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -24021,6 +24021,23 @@
       "remarks": "",
       "next_followup_date": "2026-12-06",
       "location": "Tibri",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1694,
+      "visit_date": "2026-12-05",
+      "agent_id": "AGT-1657",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr. Sahil verma",
+      "mobile": "9646446636",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Forex\",\"Bus Booking\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-06",
+      "location": "Purana Shalla",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
