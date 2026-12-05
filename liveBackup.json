@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-05T07:08:12.254Z",
+  "backed_up_at": "2026-12-05T07:14:50.559Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -24034,6 +24034,23 @@
       "mobile": "9646446636",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Forex\",\"Bus Booking\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-06",
+      "location": "Purana Shalla",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1695,
+      "visit_date": "2026-12-05",
+      "agent_id": "AGT-1656",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr. Davider kumar",
+      "mobile": "9876156097",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
       "response_level": "Interested / Warm",
       "remarks": "",
       "next_followup_date": "2026-12-06",
