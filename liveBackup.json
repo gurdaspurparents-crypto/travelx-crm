@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-07T07:36:54.717Z",
+  "backed_up_at": "2026-12-07T07:40:28.483Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -2081,7 +2081,7 @@
       "city": "Kalanour",
       "area": "Near Bus Stand, Kalanaur",
       "agent_type": "Retail Travel Agent",
-      "stage": "Active",
+      "stage": "Dormant",
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
@@ -24310,6 +24310,23 @@
       "remarks": "",
       "next_followup_date": "2026-12-08",
       "location": "Gosal",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1711,
+      "visit_date": "2026-12-07",
+      "agent_id": "AGT-1530",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr. Satnam singh",
+      "mobile": "9855139305",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-08",
+      "location": "Kalanour",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
