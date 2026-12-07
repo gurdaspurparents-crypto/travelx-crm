@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-07T05:20:05.960Z",
+  "backed_up_at": "2026-12-07T05:27:41.005Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -24208,6 +24208,23 @@
       "remarks": "",
       "next_followup_date": "2026-12-06",
       "location": "Tibri",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1705,
+      "visit_date": "2026-12-07",
+      "agent_id": "AGT-1475",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr. Anmol",
+      "mobile": "8847092315",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Forex\",\"Hotel Booking\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-08",
+      "location": "Jaura Chattran",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
