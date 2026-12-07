@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-07T09:51:55.577Z",
+  "backed_up_at": "2026-12-07T09:52:10.522Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -24493,6 +24493,23 @@
       "mobile": "9870164384",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Tour Packages\",\"Visa Services\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-08",
+      "location": "Kalanour",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1722,
+      "visit_date": "2026-12-07",
+      "agent_id": "AGT-1987",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr vicky ",
+      "mobile": " 9779421659",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Visa Services\",\"Domestic Flight\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
       "response_level": "Interested / Warm",
       "remarks": "",
       "next_followup_date": "2026-12-08",
