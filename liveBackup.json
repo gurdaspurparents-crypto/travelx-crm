@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-08T09:36:26.539Z",
+  "backed_up_at": "2026-12-08T09:46:20.088Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -24803,6 +24803,23 @@
       "remarks": "",
       "next_followup_date": "2026-12-09",
       "location": "Kotli Surat Malhi",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1740,
+      "visit_date": "2026-12-08",
+      "agent_id": "AGT-2088",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Parminder singh ",
+      "mobile": "9779065728",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-09",
+      "location": "Kotli surat malhi",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
