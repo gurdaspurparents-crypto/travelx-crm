@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-08T11:29:31.787Z",
+  "backed_up_at": "2026-12-08T11:32:23.912Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -80032,6 +80032,23 @@
       "status": "Completed",
       "remarks": "",
       "created_at": "2026-12-07T15:13:14.691Z"
+    },
+    {
+      "id": 53,
+      "trip_date": "2026-12-08",
+      "executive_name": "Bikramjit Singh",
+      "start_meter_reading": 0,
+      "end_meter_reading": 100,
+      "start_time": "11:32 AM",
+      "end_time": "11:32 AM",
+      "start_location": "Office Departure",
+      "end_location": "Office Return",
+      "total_km": 100,
+      "rate_per_km": 3,
+      "conveyance_amount": 300,
+      "status": "Completed",
+      "remarks": "",
+      "created_at": "2026-12-08T11:32:13.406Z"
     }
   ],
   "deleted_entities": [
