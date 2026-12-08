@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-08T07:52:03.839Z",
+  "backed_up_at": "2026-12-08T07:53:06.245Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -24714,6 +24714,23 @@
       "mobile": "+91 70098 28340",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Bus Booking\",\"Forex\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-09",
+      "location": "Wadala Bangar",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1735,
+      "visit_date": "2026-12-08",
+      "agent_id": "AGT-1995",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr Gagan ",
+      "mobile": "9779327538 ",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
       "response_level": "Interested / Warm",
       "remarks": "",
       "next_followup_date": "2026-12-09",
