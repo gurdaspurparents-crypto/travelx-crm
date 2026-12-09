@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-09T06:31:39.335Z",
+  "backed_up_at": "2026-12-09T06:45:51.821Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -79323,6 +79323,26 @@
       "agent_id": "AGT-1259",
       "product": "International Flight",
       "query_details": "dxb-atq",
+      "travel_date": "2026-12-24",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-10",
+      "status": "New",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": null,
+      "rejection_remarks": null
+    },
+    {
+      "id": "QRY-5871",
+      "query_date": "2026-12-09",
+      "agent_id": "AGT-1363",
+      "product": "International Flight",
+      "query_details": "atq-del",
       "travel_date": "2026-12-24",
       "pax_details": "2 Adults",
       "estimated_value": 0,
