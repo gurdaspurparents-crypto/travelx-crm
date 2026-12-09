@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-09T10:11:38.699Z",
+  "backed_up_at": "2026-12-09T10:15:16.438Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -25105,6 +25105,23 @@
       "mobile": "+91 94648 63412",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Tour Packages\",\"Visa Services\",\"International Flight\",\"Travel Insurance\",\"Bus Booking\",\"Forex\",\"Hotel Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-10",
+      "location": "Beant clg ",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1758,
+      "visit_date": "2026-12-09",
+      "agent_id": "AGT-2072",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Ajay ",
+      "mobile": "7508111968",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\"]",
       "response_level": "Interested / Warm",
       "remarks": "",
       "next_followup_date": "2026-12-10",
