@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-09T09:51:49.657Z",
+  "backed_up_at": "2026-12-09T09:53:48.216Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -25058,6 +25058,23 @@
       "remarks": "",
       "next_followup_date": "2026-12-10",
       "location": "Bhotoya",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1755,
+      "visit_date": "2026-12-09",
+      "agent_id": "AGT-2033",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "nitin ",
+      "mobile": "+91 98788 50249",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-10",
+      "location": "Beant clg ",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
