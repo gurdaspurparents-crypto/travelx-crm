@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-09T08:11:35.923Z",
+  "backed_up_at": "2026-12-09T08:11:58.979Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -24969,6 +24969,23 @@
       "mobile": "9878073162",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-10",
+      "location": "Kalijpur",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1750,
+      "visit_date": "2026-12-09",
+      "agent_id": "AGT-1567",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "mr.charnjit sharma",
+      "mobile": "9914259306",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Tour Packages\",\"Domestic Flight\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\",\"Visa Services\"]",
       "response_level": "Interested / Warm",
       "remarks": "",
       "next_followup_date": "2026-12-10",
