@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-09T08:11:58.979Z",
+  "backed_up_at": "2026-12-09T08:12:12.039Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -24990,6 +24990,23 @@
       "remarks": "",
       "next_followup_date": "2026-12-10",
       "location": "Kalijpur",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1751,
+      "visit_date": "2026-12-09",
+      "agent_id": "AGT-2103",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "SUMEL",
+      "mobile": "9878073162",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"Cruise\",\"International Flight\",\"Hotel Booking\",\"Bus Booking\",\"Forex\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-10",
+      "location": "KALIJPUR",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
