@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-10T09:06:34.447Z",
+  "backed_up_at": "2026-12-10T09:08:58.704Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -79767,6 +79767,26 @@
       "agent_id": "AGT-2043",
       "product": "International Flight",
       "query_details": "mru-del",
+      "travel_date": "2026-12-25",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-11",
+      "status": "New",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": null,
+      "rejection_remarks": null
+    },
+    {
+      "id": "QRY-5885",
+      "query_date": "2026-12-10",
+      "agent_id": "AGT-1850",
+      "product": "International Flight",
+      "query_details": "shj-atq",
       "travel_date": "2026-12-25",
       "pax_details": "2 Adults",
       "estimated_value": 0,
