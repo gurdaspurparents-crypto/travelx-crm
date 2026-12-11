@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-11T08:52:24.370Z",
+  "backed_up_at": "2026-12-11T08:55:44.953Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -5627,6 +5627,20 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-12-04",
+      "payment_terms": "Not Discussed"
+    },
+    {
+      "id": "AGT-2116",
+      "name": "bunty",
+      "company_name": "bunty travel",
+      "mobile": "8146376041",
+      "city": "pandori ghoman",
+      "area": "pandori ghoman ",
+      "agent_type": "Retail Travel Agent",
+      "stage": "Inactive",
+      "assigned_marketing_exec": "Bikramjit Singh",
+      "assigned_telephonic_exec": "Simranjit Kaur",
+      "created_at": "2026-12-11",
       "payment_terms": "Not Discussed"
     }
   ],
