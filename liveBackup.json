@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-11T07:26:12.164Z",
+  "backed_up_at": "2026-12-11T07:26:23.546Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -4349,7 +4349,7 @@
       "city": "Dera Baba Nanak",
       "area": "Main Market",
       "agent_type": "Retail Travel Agent",
-      "stage": "Followup",
+      "stage": "QueryReceived",
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-09-17",
@@ -80189,6 +80189,26 @@
       "agent_id": "AGT-2077",
       "product": "International Flight",
       "query_details": "del-fco",
+      "travel_date": "2026-12-26",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-12",
+      "status": "New",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": null,
+      "rejection_remarks": null
+    },
+    {
+      "id": "QRY-5905",
+      "query_date": "2026-12-11",
+      "agent_id": "AGT-2001",
+      "product": "International Flight",
+      "query_details": "del-kwi",
       "travel_date": "2026-12-26",
       "pax_details": "2 Adults",
       "estimated_value": 0,
