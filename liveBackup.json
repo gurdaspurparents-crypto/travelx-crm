@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-11T05:34:07.963Z",
+  "backed_up_at": "2026-12-11T05:36:26.848Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -1913,7 +1913,7 @@
       "city": "Kahnuwan",
       "area": "Kahnuwan",
       "agent_type": "Retail Travel Agent",
-      "stage": "Active",
+      "stage": "Dormant",
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
@@ -79933,6 +79933,26 @@
       "quoted_amount": 0,
       "handling_employee": "Simranjit Kaur",
       "followup_date": "2026-12-11",
+      "status": "Rejected",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": "Competitor Rate",
+      "rejection_remarks": ""
+    },
+    {
+      "id": "QRY-5896",
+      "query_date": "2026-12-11",
+      "agent_id": "AGT-1491",
+      "product": "International Flight",
+      "query_details": "atq-sin",
+      "travel_date": "2026-12-26",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-12",
       "status": "New",
       "booking_date": null,
       "booking_value": 0,
@@ -81845,6 +81865,11 @@
       "id": "QRY-5889",
       "entity_type": "query",
       "deleted_at": "2026-12-10 11:28:57"
+    },
+    {
+      "id": "QRY-5895",
+      "entity_type": "query",
+      "deleted_at": "2026-12-11 05:36:16"
     }
   ]
 }
