@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-11T08:55:44.953Z",
+  "backed_up_at": "2026-12-11T08:56:02.890Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -5637,7 +5637,7 @@
       "city": "pandori ghoman",
       "area": "pandori ghoman ",
       "agent_type": "Retail Travel Agent",
-      "stage": "Inactive",
+      "stage": "QueryReceived",
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-12-11",
@@ -80297,6 +80297,26 @@
       "agent_id": "AGT-1259",
       "product": "International Flight",
       "query_details": "dxb-atq",
+      "travel_date": "2026-12-26",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-12",
+      "status": "New",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": null,
+      "rejection_remarks": null
+    },
+    {
+      "id": "QRY-5908",
+      "query_date": "2026-12-11",
+      "agent_id": "AGT-2116",
+      "product": "International Flight",
+      "query_details": "del-auh",
       "travel_date": "2026-12-26",
       "pax_details": "2 Adults",
       "estimated_value": 0,
