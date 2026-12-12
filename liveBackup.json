@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-12T07:42:21.919Z",
+  "backed_up_at": "2026-12-12T07:49:56.401Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -25510,6 +25510,23 @@
       "mobile": "8699509385",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-13",
+      "location": "Gurdaspur",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1781,
+      "visit_date": "2026-12-12",
+      "agent_id": "AGT-1426",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr.yashpal",
+      "mobile": "9915979748",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Travel Insurance\",\"Tour Packages\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
       "response_level": "Interested / Warm",
       "remarks": "",
       "next_followup_date": "2026-12-13",
