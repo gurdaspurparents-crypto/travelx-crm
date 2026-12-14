@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-14T08:08:48.302Z",
+  "backed_up_at": "2026-12-14T08:31:18.696Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -5329,7 +5329,7 @@
       "city": "dera baba nanak",
       "area": "dera baba nanak",
       "agent_type": "Retail Travel Agent",
-      "stage": "Followup",
+      "stage": "QueryReceived",
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-24",
@@ -81321,6 +81321,26 @@
       "agent_id": "AGT-2117",
       "product": "International Flight",
       "query_details": "atq-dxb",
+      "travel_date": "2026-12-29",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-15",
+      "status": "New",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": null,
+      "rejection_remarks": null
+    },
+    {
+      "id": "QRY-5933",
+      "query_date": "2026-12-14",
+      "agent_id": "AGT-2091",
+      "product": "International Flight",
+      "query_details": "atq-shj",
       "travel_date": "2026-12-29",
       "pax_details": "2 Adults",
       "estimated_value": 0,
