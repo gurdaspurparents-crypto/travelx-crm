@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-14T10:50:36.812Z",
+  "backed_up_at": "2026-12-14T10:52:30.715Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -25932,6 +25932,23 @@
       "mobile": "9888800483",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-15",
+      "location": "Bhaini Mia Khan",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1805,
+      "visit_date": "2026-12-14",
+      "agent_id": "AGT-1923",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "kuldeep",
+      "mobile": "9814740029",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Forex\",\"Hotel Booking\",\"Bus Booking\",\"Money Transfer\"]",
       "response_level": "Interested / Warm",
       "remarks": "",
       "next_followup_date": "2026-12-15",
