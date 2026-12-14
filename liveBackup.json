@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-14T06:07:16.940Z",
+  "backed_up_at": "2026-12-14T06:07:27.618Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -25695,6 +25695,23 @@
       "executive_name": "Bikramjit Singh",
       "person_met": "Mr.ghai",
       "mobile": "9872795992",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-15",
+      "location": "Kahnuwan",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1792,
+      "visit_date": "2026-12-14",
+      "agent_id": "AGT-1508",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr.chip ",
+      "mobile": "9462520813",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
       "response_level": "Interested / Warm",
