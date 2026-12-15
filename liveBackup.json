@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-15T09:48:01.385Z",
+  "backed_up_at": "2026-12-15T09:48:25.819Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -1770,8 +1770,8 @@
       "name": "Mr. Sukhraj singh",
       "company_name": "Sidhu Travel Agency",
       "mobile": "9876067504",
-      "city": "Dhariwal",
-      "area": "Dhariwal",
+      "city": "Gurdaspur",
+      "area": "Gsp",
       "agent_type": "Retail Travel Agent",
       "stage": "Dormant",
       "assigned_marketing_exec": "Bikram",
