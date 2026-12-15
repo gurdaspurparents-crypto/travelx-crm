@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-15T10:19:07.662Z",
+  "backed_up_at": "2026-12-15T10:44:55.207Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -26304,6 +26304,40 @@
       "remarks": "",
       "next_followup_date": "2026-12-16",
       "location": "Dhariwal",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1825,
+      "visit_date": "2026-12-15",
+      "agent_id": "AGT-1119",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr. Baljeet singh",
+      "mobile": "6239514921",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-16",
+      "location": "Kot Santokh Rai",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1826,
+      "visit_date": "2026-12-15",
+      "agent_id": "AGT-1911",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "MR chuhan ",
+      "mobile": "7889160326",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-16",
+      "location": "Kot Santokh Rai",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
