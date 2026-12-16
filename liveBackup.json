@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-16T10:28:41.437Z",
+  "backed_up_at": "2026-12-16T10:29:09.188Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -83435,26 +83435,6 @@
       "rejection_remarks": null
     },
     {
-      "id": "QRY-5976",
-      "query_date": "2026-12-16",
-      "agent_id": "AGT-1106",
-      "product": "International Flight",
-      "query_details": "del-lis",
-      "travel_date": "2026-12-31",
-      "pax_details": "2 Adults",
-      "estimated_value": 0,
-      "quoted_amount": 0,
-      "handling_employee": "Simranjit Kaur",
-      "followup_date": "2026-12-17",
-      "status": "New",
-      "booking_date": null,
-      "booking_value": 0,
-      "booking_ref_no": null,
-      "closing_employee": null,
-      "rejection_reason": null,
-      "rejection_remarks": null
-    },
-    {
       "id": "QRY-5977",
       "query_date": "2026-12-16",
       "agent_id": "AGT-1106",
@@ -85496,6 +85476,11 @@
       "id": "3741",
       "entity_type": "call",
       "deleted_at": "2026-12-16 10:21:03"
+    },
+    {
+      "id": "QRY-5976",
+      "entity_type": "query",
+      "deleted_at": "2026-12-16 10:28:58"
     }
   ]
 }
