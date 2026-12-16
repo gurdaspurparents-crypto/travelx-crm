@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-16T10:40:03.690Z",
+  "backed_up_at": "2026-12-16T10:45:56.462Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -26504,6 +26504,23 @@
       "mobile": "6280901326",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-17",
+      "location": "Nikke Ghuman",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1837,
+      "visit_date": "2026-12-16",
+      "agent_id": "AGT-1930",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Chahal ",
+      "mobile": "7508452745",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Tour Packages\",\"Visa Services\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
       "response_level": "Interested / Warm",
       "remarks": "",
       "next_followup_date": "2026-12-17",
