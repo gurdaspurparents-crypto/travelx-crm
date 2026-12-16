@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-16T11:05:33.276Z",
+  "backed_up_at": "2026-12-16T11:06:10.568Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -5693,7 +5693,7 @@
       "city": "Nikke ghuman ",
       "area": "Main Market",
       "agent_type": "Retail Travel Agent",
-      "stage": "Inactive",
+      "stage": "Visited",
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-12-16",
@@ -26539,6 +26539,23 @@
       "remarks": "",
       "next_followup_date": "2026-12-17",
       "location": "Nikke Ghuman",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1838,
+      "visit_date": "2026-12-16",
+      "agent_id": "AGT-2120",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr. Gagan singh ",
+      "mobile": "+91 98727 33945",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "New agt ",
+      "next_followup_date": "2026-12-17",
+      "location": "Nikke ghuman ",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
