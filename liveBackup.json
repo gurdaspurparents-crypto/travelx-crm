@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-16T08:01:10.714Z",
+  "backed_up_at": "2026-12-16T08:01:34.242Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -4801,7 +4801,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-02",
-      "payment_terms": "Not Discussed"
+      "payment_terms": "Advance Payment"
     },
     {
       "id": "AGT-2047",
@@ -26417,6 +26417,23 @@
       "executive_name": "Bikramjit Singh",
       "person_met": "virak",
       "mobile": "8892110001",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-17",
+      "location": "Naushera Majha Singh",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1832,
+      "visit_date": "2026-12-16",
+      "agent_id": "AGT-1928",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "sukhdev singh",
+      "mobile": "8283025383",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
       "response_level": "Interested / Warm",
@@ -66133,6 +66150,21 @@
       "remarks": "",
       "next_followup_date": "2026-12-17",
       "payment_terms": "After Booking / Credit"
+    },
+    {
+      "id": 3769,
+      "call_date": "2026-11-25",
+      "agent_id": "AGT-2046",
+      "visit_id": 1497,
+      "executive_name": "Simranjit Kaur",
+      "is_connected": 1,
+      "services_discussed": "[\"Domestic Flight\",\"Tour Packages\"]",
+      "agent_requirement": "",
+      "interest_level": "Interested / Warm",
+      "call_result": "Call Again Later",
+      "remarks": "",
+      "next_followup_date": "2026-12-17",
+      "payment_terms": "Advance Payment"
     }
   ],
   "queries": [
