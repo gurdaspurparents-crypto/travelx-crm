@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-16T10:20:31.326Z",
+  "backed_up_at": "2026-12-16T10:21:22.272Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -5539,7 +5539,7 @@
       "city": "Harchowal",
       "area": "Main Market",
       "agent_type": "Retail Travel Agent",
-      "stage": "Followup",
+      "stage": "Visited",
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-11-20",
@@ -65783,21 +65783,6 @@
       "payment_terms": null
     },
     {
-      "id": 3741,
-      "call_date": "2026-12-16",
-      "agent_id": "AGT-2109",
-      "visit_id": 1473,
-      "executive_name": "Simranjit Kaur",
-      "is_connected": 1,
-      "services_discussed": "[\"Domestic Flight\",\"Tour Packages\"]",
-      "agent_requirement": "",
-      "interest_level": "Interested / Warm",
-      "call_result": "Interested",
-      "remarks": "",
-      "next_followup_date": "2026-12-17",
-      "payment_terms": null
-    },
-    {
       "id": 3742,
       "call_date": "2026-11-23",
       "agent_id": "AGT-1071",
@@ -66287,8 +66272,8 @@
       "services_discussed": "[\"Domestic Flight\",\"Tour Packages\"]",
       "agent_requirement": "",
       "interest_level": "Interested / Warm",
-      "call_result": "Interested",
-      "remarks": "",
+      "call_result": "Call Again Later",
+      "remarks": "Rescheduled to Call Again Later",
       "next_followup_date": "2026-12-17",
       "payment_terms": null
     },
@@ -85436,6 +85421,11 @@
       "id": "QRY-5974",
       "entity_type": "query",
       "deleted_at": "2026-12-16 10:19:17"
+    },
+    {
+      "id": "3741",
+      "entity_type": "call",
+      "deleted_at": "2026-12-16 10:21:03"
     }
   ]
 }
