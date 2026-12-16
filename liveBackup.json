@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-16T08:01:34.242Z",
+  "backed_up_at": "2026-12-16T08:02:16.917Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -4857,7 +4857,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-02",
-      "payment_terms": "Not Discussed"
+      "payment_terms": "Advance Payment"
     },
     {
       "id": "AGT-2052",
@@ -66162,6 +66162,21 @@
       "agent_requirement": "",
       "interest_level": "Interested / Warm",
       "call_result": "Call Again Later",
+      "remarks": "",
+      "next_followup_date": "2026-12-17",
+      "payment_terms": "Advance Payment"
+    },
+    {
+      "id": 3770,
+      "call_date": "2026-11-25",
+      "agent_id": "AGT-2051",
+      "visit_id": 1498,
+      "executive_name": "Simranjit Kaur",
+      "is_connected": 1,
+      "services_discussed": "[\"Domestic Flight\",\"Tour Packages\"]",
+      "agent_requirement": "bolte kam aye ga to krege ",
+      "interest_level": "Interested / Warm",
+      "call_result": "Requirement Received",
       "remarks": "",
       "next_followup_date": "2026-12-17",
       "payment_terms": "Advance Payment"
