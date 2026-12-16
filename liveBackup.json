@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-16T09:57:31.652Z",
+  "backed_up_at": "2026-12-16T09:57:42.988Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -26470,6 +26470,23 @@
       "mobile": "9988948881",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Tour Packages\",\"Visa Services\",\"Travel Insurance\",\"Forex\",\"Bus Booking\",\"Hotel Booking\",\"International Flight\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-17",
+      "location": "Kundha",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1835,
+      "visit_date": "2026-12-16",
+      "agent_id": "AGT-1936",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Ranjit singh",
+      "mobile": "98550 56637",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
       "response_level": "Interested / Warm",
       "remarks": "",
       "next_followup_date": "2026-12-17",
