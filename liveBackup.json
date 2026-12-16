@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-16T10:54:30.569Z",
+  "backed_up_at": "2026-12-16T11:05:33.276Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -5683,6 +5683,20 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-12-15",
+      "payment_terms": "Not Discussed"
+    },
+    {
+      "id": "AGT-2120",
+      "name": "Mr. Gagan singh ",
+      "company_name": "Gagan digital cafe ",
+      "mobile": "+91 98727 33945",
+      "city": "Nikke ghuman ",
+      "area": "Main Market",
+      "agent_type": "Retail Travel Agent",
+      "stage": "Inactive",
+      "assigned_marketing_exec": "Bikramjit Singh",
+      "assigned_telephonic_exec": "Simranjit Kaur",
+      "created_at": "2026-12-16",
       "payment_terms": "Not Discussed"
     }
   ],
