@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-16T08:21:47.934Z",
+  "backed_up_at": "2026-12-16T09:10:03.695Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -167,7 +167,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1050",
@@ -293,7 +293,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1074",
@@ -307,7 +307,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1075",
@@ -335,7 +335,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1077",
@@ -1637,7 +1637,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1441",
@@ -1651,7 +1651,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1444",
@@ -2351,7 +2351,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1590",
@@ -2659,7 +2659,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1682",
@@ -2967,7 +2967,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1764",
@@ -2981,7 +2981,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1769",
@@ -2995,7 +2995,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1771",
@@ -3009,7 +3009,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1780",
@@ -3023,7 +3023,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1783",
@@ -3037,7 +3037,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1786",
@@ -3051,7 +3051,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1787",
@@ -3065,7 +3065,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1788",
@@ -3079,7 +3079,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1789",
@@ -3093,7 +3093,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1791",
@@ -3107,7 +3107,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1792",
@@ -3849,7 +3849,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-09-03",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-1936",
@@ -4479,7 +4479,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-09-23",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2017",
@@ -4507,7 +4507,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-09-23",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2022",
@@ -4731,7 +4731,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-09-26",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2042",
@@ -4745,7 +4745,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-09-26",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2043",
@@ -4801,7 +4801,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-02",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2047",
@@ -4815,7 +4815,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-02",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2048",
@@ -4843,7 +4843,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-02",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2051",
@@ -4857,7 +4857,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-02",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2052",
@@ -4871,7 +4871,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-02",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2053",
@@ -4885,7 +4885,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-02",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2054",
@@ -4997,7 +4997,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-05",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2064",
@@ -5165,7 +5165,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-20",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2079",
@@ -5207,7 +5207,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-22",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2082",
@@ -5221,7 +5221,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-22",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2083",
@@ -5235,7 +5235,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-22",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2084",
@@ -5249,7 +5249,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-22",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2085",
@@ -5263,7 +5263,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-22",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2086",
@@ -5277,7 +5277,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-22",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2087",
@@ -5375,7 +5375,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-29",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2095",
@@ -5543,7 +5543,7 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-11-20",
-      "payment_terms": "Advance Payment"
+      "payment_terms": "Not Discussed"
     },
     {
       "id": "AGT-2110",
@@ -65609,7 +65609,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3733,
@@ -65624,7 +65624,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3734,
@@ -65639,7 +65639,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": null
     },
     {
       "id": 3735,
@@ -65654,7 +65654,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": null
     },
     {
       "id": 3736,
@@ -65669,7 +65669,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3737,
@@ -65684,7 +65684,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3738,
@@ -65699,7 +65699,7 @@
       "call_result": "Call Again Later",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3739,
@@ -65714,7 +65714,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3740,
@@ -65729,7 +65729,7 @@
       "call_result": "Call Again Later",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3741,
@@ -65744,7 +65744,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3742,
@@ -65759,7 +65759,7 @@
       "call_result": "Call Again Later",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3743,
@@ -65774,7 +65774,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3744,
@@ -65789,7 +65789,7 @@
       "call_result": "Call Again Later",
       "remarks": "",
       "next_followup_date": "2026-12-18",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3745,
@@ -65804,7 +65804,7 @@
       "call_result": "Call Again Later",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3746,
@@ -65819,7 +65819,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": null
     },
     {
       "id": 3747,
@@ -65834,7 +65834,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3748,
@@ -65849,7 +65849,7 @@
       "call_result": "Call Again Later",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3749,
@@ -65864,7 +65864,7 @@
       "call_result": "Call Again Later",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3750,
@@ -65879,7 +65879,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3751,
@@ -65894,7 +65894,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3752,
@@ -65909,7 +65909,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3753,
@@ -65924,7 +65924,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3754,
@@ -65939,7 +65939,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": null
     },
     {
       "id": 3755,
@@ -65954,7 +65954,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3756,
@@ -65969,7 +65969,7 @@
       "call_result": "Call Again Later",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3757,
@@ -65984,7 +65984,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": null
     },
     {
       "id": 3758,
@@ -65999,7 +65999,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3759,
@@ -66014,7 +66014,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": null
     },
     {
       "id": 3760,
@@ -66029,7 +66029,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": null
     },
     {
       "id": 3761,
@@ -66044,7 +66044,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3762,
@@ -66059,7 +66059,7 @@
       "call_result": "Call Again Later",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3763,
@@ -66074,7 +66074,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": null
     },
     {
       "id": 3764,
@@ -66089,7 +66089,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": null
     },
     {
       "id": 3765,
@@ -66104,7 +66104,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3766,
@@ -66119,7 +66119,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": null
     },
     {
       "id": 3767,
@@ -66134,7 +66134,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": null
     },
     {
       "id": 3768,
@@ -66149,7 +66149,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": null
     },
     {
       "id": 3769,
@@ -66164,7 +66164,7 @@
       "call_result": "Call Again Later",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3770,
@@ -66179,7 +66179,7 @@
       "call_result": "Requirement Received",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3771,
@@ -66194,7 +66194,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     },
     {
       "id": 3772,
@@ -66209,7 +66209,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": null
     },
     {
       "id": 3773,
@@ -66224,7 +66224,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": null
     },
     {
       "id": 3774,
@@ -66239,7 +66239,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": null
     },
     {
       "id": 3775,
@@ -66254,7 +66254,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "After Booking / Credit"
+      "payment_terms": null
     },
     {
       "id": 3776,
@@ -66269,7 +66269,7 @@
       "call_result": "Interested",
       "remarks": "",
       "next_followup_date": "2026-12-17",
-      "payment_terms": "Advance Payment"
+      "payment_terms": null
     }
   ],
   "queries": [
