@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-16T11:16:55.992Z",
+  "backed_up_at": "2026-12-16T11:23:43.682Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -83542,6 +83542,26 @@
       "agent_id": "AGT-1038",
       "product": "International Flight",
       "query_details": "del-lis",
+      "travel_date": "2026-12-31",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-17",
+      "status": "New",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": null,
+      "rejection_remarks": null
+    },
+    {
+      "id": "QRY-5979",
+      "query_date": "2026-12-16",
+      "agent_id": "AGT-1573",
+      "product": "International Flight",
+      "query_details": "atq-del",
       "travel_date": "2026-12-31",
       "pax_details": "2 Adults",
       "estimated_value": 0,
