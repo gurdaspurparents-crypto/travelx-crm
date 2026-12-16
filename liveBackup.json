@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-16T09:57:07.024Z",
+  "backed_up_at": "2026-12-16T09:57:31.652Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -26457,6 +26457,23 @@
       "remarks": "",
       "next_followup_date": "2026-12-17",
       "location": "Naushera Majha Singh",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1834,
+      "visit_date": "2026-12-16",
+      "agent_id": "AGT-1590",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr. Amandeep singh",
+      "mobile": "9988948881",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Tour Packages\",\"Visa Services\",\"Travel Insurance\",\"Forex\",\"Bus Booking\",\"Hotel Booking\",\"International Flight\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-17",
+      "location": "Kundha",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
