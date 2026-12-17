@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-16T12:49:02.782Z",
+  "backed_up_at": "2026-12-17T04:41:22.594Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -83568,6 +83568,26 @@
       "quoted_amount": 0,
       "handling_employee": "Simranjit Kaur",
       "followup_date": "2026-12-17",
+      "status": "Rejected",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": "Agent Did Not Respond",
+      "rejection_remarks": ""
+    },
+    {
+      "id": "QRY-5980",
+      "query_date": "2026-12-17",
+      "agent_id": "AGT-1933",
+      "product": "International Flight",
+      "query_details": "mct-doha",
+      "travel_date": "2027-01-01",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-18",
       "status": "New",
       "booking_date": null,
       "booking_value": 0,
