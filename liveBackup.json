@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-17T07:04:03.515Z",
+  "backed_up_at": "2026-12-17T07:04:21.270Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -21317,23 +21317,6 @@
       "remarks": "",
       "next_followup_date": "2026-11-26",
       "location": "Ghuman",
-      "gps_latitude": null,
-      "gps_longitude": null,
-      "gps_address": null
-    },
-    {
-      "id": 1530,
-      "visit_date": "2026-11-25",
-      "agent_id": "AGT-2101",
-      "executive_name": "Bikramjit Singh",
-      "person_met": "satnam singh",
-      "mobile": "9815995817",
-      "is_new_agent": 0,
-      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
-      "response_level": "Interested / Warm",
-      "remarks": "",
-      "next_followup_date": "2026-11-26",
-      "location": "ghuman",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
@@ -86192,6 +86175,11 @@
       "id": "QRY-5976",
       "entity_type": "query",
       "deleted_at": "2026-12-16 10:28:58"
+    },
+    {
+      "id": "1530",
+      "entity_type": "visit",
+      "deleted_at": "2026-12-17 07:04:10"
     }
   ]
 }
