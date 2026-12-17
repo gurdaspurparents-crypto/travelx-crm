@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-17T08:31:28.756Z",
+  "backed_up_at": "2026-12-17T08:32:36.672Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -26666,6 +26666,23 @@
       "executive_name": "Bikramjit Singh",
       "person_met": "Mr.aman ",
       "mobile": "8528884111",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-18",
+      "location": "Seikhwan",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1846,
+      "visit_date": "2026-12-17",
+      "agent_id": "AGT-2018",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "jagga",
+      "mobile": "883-7702315",
       "is_new_agent": 0,
       "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
       "response_level": "Interested / Warm",
