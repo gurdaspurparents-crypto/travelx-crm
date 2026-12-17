@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-17T08:20:25.472Z",
+  "backed_up_at": "2026-12-17T08:20:40.907Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -3509,11 +3509,11 @@
       "city": "Kotli Surat Malhi",
       "area": "Kotli Surat Malhi",
       "agent_type": "Retail Travel Agent",
-      "stage": "Followup",
+      "stage": "Inactive",
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "Not Discussed"
+      "payment_terms": "Advance Payment"
     },
     {
       "id": "AGT-1901",
@@ -70132,6 +70132,21 @@
       "remarks": "",
       "next_followup_date": "2026-12-18",
       "payment_terms": "After Booking / Credit"
+    },
+    {
+      "id": 4020,
+      "call_date": "2026-12-09",
+      "agent_id": "AGT-1899",
+      "visit_id": 1738,
+      "executive_name": "Simranjit Kaur",
+      "is_connected": 1,
+      "services_discussed": "[\"Domestic Flight\",\"Tour Packages\"]",
+      "agent_requirement": "",
+      "interest_level": "Interested / Warm",
+      "call_result": "Not Interested",
+      "remarks": "",
+      "next_followup_date": "2026-12-18",
+      "payment_terms": "Advance Payment"
     }
   ],
   "queries": [
