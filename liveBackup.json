@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-17T07:03:22.339Z",
+  "backed_up_at": "2026-12-17T07:04:03.515Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -1045,11 +1045,11 @@
       "city": "Ghuman",
       "area": "Ghuman",
       "agent_type": "Retail Travel Agent",
-      "stage": "Active",
+      "stage": "Dormant",
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "Not Discussed"
+      "payment_terms": "After Booking / Credit"
     },
     {
       "id": "AGT-1283",
@@ -66890,6 +66890,21 @@
       "remarks": "",
       "next_followup_date": "2026-12-18",
       "payment_terms": "Advance Payment"
+    },
+    {
+      "id": 3805,
+      "call_date": "2026-11-27",
+      "agent_id": "AGT-1281",
+      "visit_id": 1529,
+      "executive_name": "Simranjit Kaur",
+      "is_connected": 1,
+      "services_discussed": "[\"Domestic Flight\",\"Tour Packages\"]",
+      "agent_requirement": "",
+      "interest_level": "Interested / Warm",
+      "call_result": "Interested",
+      "remarks": "",
+      "next_followup_date": "2026-12-18",
+      "payment_terms": "After Booking / Credit"
     }
   ],
   "queries": [
