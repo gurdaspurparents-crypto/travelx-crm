@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-17T07:36:49.327Z",
+  "backed_up_at": "2026-12-17T07:37:38.151Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -433,7 +433,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "Not Discussed"
+      "payment_terms": "Advance Payment"
     },
     {
       "id": "AGT-1106",
@@ -26638,6 +26638,23 @@
       "remarks": "",
       "next_followup_date": "2026-12-18",
       "location": "Dehriwal",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1844,
+      "visit_date": "2026-12-17",
+      "agent_id": "AGT-1771",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr. Gurdeep singh",
+      "mobile": "7508965807",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"International Flight\",\"Travel Insurance\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-18",
+      "location": "Seikhwan",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
@@ -68610,6 +68627,21 @@
       "agent_requirement": "",
       "interest_level": "Interested / Warm",
       "call_result": "Interested",
+      "remarks": "",
+      "next_followup_date": "2026-12-18",
+      "payment_terms": "Advance Payment"
+    },
+    {
+      "id": 3921,
+      "call_date": "2026-12-03",
+      "agent_id": "AGT-1096",
+      "visit_id": 1644,
+      "executive_name": "Simranjit Kaur",
+      "is_connected": 1,
+      "services_discussed": "[\"Domestic Flight\",\"Tour Packages\"]",
+      "agent_requirement": "busy c kehnde baad chkarde",
+      "interest_level": "Interested / Warm",
+      "call_result": "Call Connected / In Discussion",
       "remarks": "",
       "next_followup_date": "2026-12-18",
       "payment_terms": "Advance Payment"
