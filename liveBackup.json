@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-17T10:23:26.113Z",
+  "backed_up_at": "2026-12-17T10:23:38.662Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -26774,6 +26774,23 @@
       "remarks": "",
       "next_followup_date": "2026-12-18",
       "location": "wadala Granthia",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1852,
+      "visit_date": "2026-12-17",
+      "agent_id": "AGT-2085",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr. simar ",
+      "mobile": "78146 38088",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Bus Booking\",\"Forex\",\"Money Transfer\"]",
+      "response_level": "Interested / Warm",
+      "remarks": "",
+      "next_followup_date": "2026-12-18",
+      "location": "wadala granthia ",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
