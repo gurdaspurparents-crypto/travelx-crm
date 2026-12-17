@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-17T06:02:41.207Z",
+  "backed_up_at": "2026-12-17T06:06:56.453Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -26587,6 +26587,23 @@
       "remarks": "",
       "next_followup_date": "2026-12-17",
       "location": "Nikke Ghuman",
+      "gps_latitude": null,
+      "gps_longitude": null,
+      "gps_address": null
+    },
+    {
+      "id": 1840,
+      "visit_date": "2026-12-17",
+      "agent_id": "AGT-1071",
+      "executive_name": "Bikramjit Singh",
+      "person_met": "Mr. Maninder",
+      "mobile": "9781857770",
+      "is_new_agent": 0,
+      "products_pitched": "[\"Domestic Flight\",\"Visa Services\",\"Tour Packages\",\"Travel Insurance\",\"International Flight\",\"Hotel Booking\",\"Forex\",\"Bus Booking\",\"Money Transfer\"]",
+      "response_level": "Not Interested",
+      "remarks": "Rate problem ",
+      "next_followup_date": "2026-12-18",
+      "location": "Dehriwal",
       "gps_latitude": null,
       "gps_longitude": null,
       "gps_address": null
