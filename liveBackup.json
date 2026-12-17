@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-17T07:29:06.857Z",
+  "backed_up_at": "2026-12-17T07:29:20.990Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -2897,7 +2897,7 @@
       "assigned_marketing_exec": "Bikram",
       "assigned_telephonic_exec": "Simran",
       "created_at": "2026-08-29",
-      "payment_terms": "Not Discussed"
+      "payment_terms": "Advance Payment"
     },
     {
       "id": "AGT-1746",
@@ -68184,6 +68184,21 @@
       "call_date": "2026-12-03",
       "agent_id": "AGT-1741",
       "visit_id": 1613,
+      "executive_name": "Simranjit Kaur",
+      "is_connected": 1,
+      "services_discussed": "[\"Domestic Flight\",\"Tour Packages\"]",
+      "agent_requirement": "",
+      "interest_level": "Interested / Warm",
+      "call_result": "Interested",
+      "remarks": "",
+      "next_followup_date": "2026-12-18",
+      "payment_terms": "Advance Payment"
+    },
+    {
+      "id": 3893,
+      "call_date": "2026-12-03",
+      "agent_id": "AGT-1744",
+      "visit_id": 1614,
       "executive_name": "Simranjit Kaur",
       "is_connected": 1,
       "services_discussed": "[\"Domestic Flight\",\"Tour Packages\"]",
