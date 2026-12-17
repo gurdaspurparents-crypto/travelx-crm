@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-17T11:20:23.456Z",
+  "backed_up_at": "2026-12-17T11:20:45.163Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -88290,6 +88290,26 @@
       "closing_employee": null,
       "rejection_reason": null,
       "rejection_remarks": null
+    },
+    {
+      "id": "QRY-5998",
+      "query_date": "2026-12-17",
+      "agent_id": "AGT-1685",
+      "product": "International Flight",
+      "query_details": "del-auh",
+      "travel_date": "2027-01-01",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-18",
+      "status": "New",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": null,
+      "rejection_remarks": null
     }
   ],
   "field_trips": [
@@ -90380,6 +90400,11 @@
       "id": "QRY-5995",
       "entity_type": "query",
       "deleted_at": "2026-12-17 11:20:12"
+    },
+    {
+      "id": "QRY-5997",
+      "entity_type": "query",
+      "deleted_at": "2026-12-17 11:20:34"
     }
   ]
 }
