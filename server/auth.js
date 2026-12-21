@@ -17,7 +17,7 @@ const DEFAULT_USERS = [
     display_name: 'Owner / Admin',
     role: 'Admin / Owner',
     envKey: 'ADMIN_PASSWORD',
-    defaultHash: 'scrypt:21ef3763e33c548f1f5ed074c491dcd0:2c2f936be070836ea2ea1aa6276c47217465ead85ee1398e5d338a641256c51305ecefd0c629304a56292d4fd29c185841fda506db9e0c57f0d54eb6b601ebc2',
+    defaultHash: 'scrypt:83490438ddfd8e13521aa46d6d3107b6:591c33cfc588d54ddb3331c43682a73afcf403d55ef0284e7a2af15bec5b46f44e56a8f9fba6d72acc69697783cfcf9a3fb31ea0f2c00dbbd8f25934a8641045',
     is_active: 1
   },
   {
@@ -26,7 +26,7 @@ const DEFAULT_USERS = [
     display_name: 'Simranjit Kaur',
     role: 'Telephonic Executive',
     envKey: 'SIMRAN_PASSWORD',
-    defaultHash: 'scrypt:6208ee47830db28983b9cb886457d170:e3062021ccb8506ab93bc2393657edba4fbac65d4d3ecb6a29cd56c3c630490a8db682fdbfe3e5e86ec518ec2f61c3adfcdd12688ab06d5203942d3349a91db1',
+    defaultHash: 'scrypt:d80c95c878d897dd35946d4cfbd369b1:9a06e051db507bc2c8cc84d10a8eb684388a3811c144bce71c25916641e62ae7876cc28275c5179807c14ac58fdb67f236ea843e015c830731d3e86c18935374',
     is_active: 1
   },
   {
@@ -35,7 +35,7 @@ const DEFAULT_USERS = [
     display_name: 'Yug',
     role: 'Yug (Calling Executive)',
     envKey: 'YUG_PASSWORD',
-    defaultHash: 'scrypt:f25ac56daf50e4337d63e17dd5af498d:d6769eb1d7d6432083a790fa059bc38ad0e364fba7f369a50df00294f1c89b20b5ec552aa124416e61b833801adcd7f5eb94968007bd364803864a12301e8cec',
+    defaultHash: 'scrypt:ac49310a6eba4d750187a7b7fba9ec2f:470ce0cf853421bcb008f73a2ff2d28e437e43fa94854073a14112453d03db466f4a72fcd34c0870e663a9b12200dbd4724708c28f46f7688f6c556214ad8929',
     is_active: 1
   },
   {
@@ -263,13 +263,13 @@ async function ensureAuthSchemaAndUsers(dbRun, dbGet) {
     const envPw = process.env[def.envKey];
 
     if (!existing) {
-      const pwHash = envPw && envPw.trim().length >= 6 ? hashPassword(envPw.trim()) : def.defaultHash;
+      const pwHash = envPw && envPw.trim().length >= 4 ? hashPassword(envPw.trim()) : def.defaultHash;
       await dbRun(
         `INSERT INTO crm_users (id, username, display_name, role, password_hash, is_active, token_version, updated_at)
          VALUES (?, ?, ?, ?, ?, ?, 1, ?)`,
         [def.id, def.username, def.display_name, def.role, pwHash, def.is_active, now]
       );
-    } else if (def.id === 'bikram' && envPw && envPw.trim().length >= 6) {
+    } else if (def.id === 'bikram' && envPw && envPw.trim().length >= 4) {
       // Only update bikram if owner explicitly sets MARKETING_PASSWORD env var; otherwise keep DB state
     }
   }
@@ -425,8 +425,8 @@ function registerAuthRoutes(app, { db, dbRun, dbAll, dbGet, syncLocalBackupFile,
       if (!currentPassword || !newPassword) {
         return res.status(400).json({ success: false, error: 'Current password and new password are required.' });
       }
-      if (newPassword.length < 6) {
-        return res.status(400).json({ success: false, error: 'New password must be at least 6 characters.' });
+      if (newPassword.length < 4) {
+        return res.status(400).json({ success: false, error: 'New password must be at least 4 characters.' });
       }
 
       const dbUser = await dbGet(`SELECT * FROM crm_users WHERE id = ?`, [req.user.id]);
@@ -491,8 +491,8 @@ function registerAuthRoutes(app, { db, dbRun, dbAll, dbGet, syncLocalBackupFile,
       if (!ALLOWED_ROLES.includes(role)) {
         return res.status(400).json({ success: false, error: 'Invalid role selected.' });
       }
-      if (password.length < 6) {
-        return res.status(400).json({ success: false, error: 'Password must be at least 6 characters.' });
+      if (password.length < 4) {
+        return res.status(400).json({ success: false, error: 'Password must be at least 4 characters.' });
       }
 
       const existing = await dbGet(`SELECT id FROM crm_users WHERE LOWER(username) = ? OR id = ?`, [username, username]);
@@ -520,8 +520,8 @@ function registerAuthRoutes(app, { db, dbRun, dbAll, dbGet, syncLocalBackupFile,
     try {
       const targetId = req.params.id;
       const newPassword = String(req.body?.new_password || '');
-      if (newPassword.length < 6) {
-        return res.status(400).json({ success: false, error: 'Password must be at least 6 characters.' });
+      if (newPassword.length < 4) {
+        return res.status(400).json({ success: false, error: 'Password must be at least 4 characters.' });
       }
 
       const target = await dbGet(`SELECT * FROM crm_users WHERE id = ?`, [targetId]);

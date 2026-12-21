@@ -68,8 +68,8 @@ export default function AccessControlModal({ currentUser, onClose }) {
 
   const handleResetPassword = async (e, u) => {
     e.preventDefault();
-    if (resetPassword.length < 6) {
-      setStatusMsg({ type: 'err', text: 'New password must be at least 6 characters.' });
+    if (resetPassword.length < 4) {
+      setStatusMsg({ type: 'err', text: 'New password must be at least 4 characters.' });
       return;
     }
     setStatusMsg(null);
@@ -143,8 +143,8 @@ export default function AccessControlModal({ currentUser, onClose }) {
   const handleSelfPasswordChange = async (e) => {
     e.preventDefault();
     setStatusMsg(null);
-    if (myNewPassword.length < 6) {
-      setStatusMsg({ type: 'err', text: 'New password must be at least 6 characters.' });
+    if (myNewPassword.length < 4) {
+      setStatusMsg({ type: 'err', text: 'New password must be at least 4 characters.' });
       return;
     }
     if (myNewPassword !== myConfirmPassword) {
@@ -266,7 +266,7 @@ export default function AccessControlModal({ currentUser, onClose }) {
                     type="text"
                     value={newUserPassword}
                     onChange={e => setNewUserPassword(e.target.value)}
-                    placeholder="Password (min 6 chars)"
+                    placeholder="Password (min 4 chars)"
                     className="px-3 py-2 rounded-lg bg-[#0b1120] border border-white/[0.1] text-xs text-white focus:outline-none focus:border-sky-500"
                   />
                   <div className="sm:col-span-2 flex justify-end gap-2">
@@ -360,7 +360,7 @@ export default function AccessControlModal({ currentUser, onClose }) {
                             autoFocus
                             value={resetPassword}
                             onChange={e => setResetPassword(e.target.value)}
-                            placeholder={`Enter new password for @${u.username} (min 6 chars)`}
+                            placeholder={`Enter new password for @${u.username} (min 4 chars)`}
                             className="flex-1 px-3 py-2 rounded-lg bg-[#0b1120] border border-sky-500/40 text-xs text-white focus:outline-none"
                           />
                           <button
@@ -397,7 +397,7 @@ export default function AccessControlModal({ currentUser, onClose }) {
                 required
                 value={myNewPassword}
                 onChange={e => setMyNewPassword(e.target.value)}
-                placeholder="New password (min 6 chars)"
+                placeholder="New password (min 4 chars)"
                 className="px-3 py-2 rounded-lg bg-[#070b14] border border-white/[0.1] text-xs text-white focus:outline-none focus:border-sky-500"
               />
               <input
