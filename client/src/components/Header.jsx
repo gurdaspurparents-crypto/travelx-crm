@@ -1,14 +1,17 @@
 import React, { useState, useEffect } from 'react';
-import { LayoutDashboard, Flame, Users, MapPin, Phone, PhoneCall, FileText, BarChart3, Sparkles, Bell, Shield, X, AlertTriangle, Clock, Plane, RotateCw } from 'lucide-react';
+import { LayoutDashboard, Flame, Users, MapPin, Phone, PhoneCall, FileText, BarChart3, Sparkles, Bell, Shield, X, AlertTriangle, Clock, Plane, RotateCw, KeyRound, LogOut } from 'lucide-react';
 import FollowupAlertModal from './FollowupAlertModal';
 import BackupRecoveryModal from './BackupRecoveryModal';
+import AccessControlModal from './AccessControlModal';
 
-export default function Header({ activeTab, onSelectTab, role, onRoleChange, onOpenAgentDrawer, onOpenModal }) {
+export default function Header({ activeTab, onSelectTab, role, currentUser, onLogout, onRoleChange, onOpenAgentDrawer, onOpenModal }) {
   const [notifications, setNotifications] = useState({ unread_count: 0, alerts: [] });
   const [followupData, setFollowupData] = useState(null);
   const [showFollowupModal, setShowFollowupModal] = useState(false);
   const [showBackupModal, setShowBackupModal] = useState(false);
+  const [showAccessModal, setShowAccessModal] = useState(false);
   const [backupStatus, setBackupStatus] = useState(null);
+  const isRealAdmin = currentUser?.role === 'Admin / Owner';
 
   useEffect(() => {
     fetchNotifications();
@@ -58,13 +61,7 @@ export default function Header({ activeTab, onSelectTab, role, onRoleChange, onO
   };
 
   const handleRoleSelect = (newRole) => {
-    if (newRole === 'Admin / Owner' && role !== 'Admin / Owner') {
-      const pin = window.prompt('🔒 Enter Admin Security PIN to access Owner Mode:', '');
-      if (pin !== '1234') {
-        alert('❌ Incorrect Admin Security PIN! Access denied.');
-        return;
-      }
-    }
+    if (!isRealAdmin) return;
     onRoleChange(newRole);
   };
 
@@ -128,7 +125,7 @@ export default function Header({ activeTab, onSelectTab, role, onRoleChange, onO
           {/* Right Controls: Backup Badge, Due Followups, Role Switcher & Notifications */}
           <div className="flex items-center gap-2 sm:gap-2.5">
             
-            {/* ✅ BACKUP STATUS BADGE — always visible */}
+            {/* ✅ BACKUP STATUS BADGE — always visible (clickable for Admin only) */}
             {(() => {
               if (!backupStatus) return null;
               const lastSuccess = backupStatus.lastSuccess;
@@ -150,9 +147,9 @@ export default function Header({ activeTab, onSelectTab, role, onRoleChange, onO
                 : 'Never';
               return (
                 <button
-                  onClick={() => setShowBackupModal(true)}
-                  title={`Backup Status: ${timeLabel}. Click to download backup to laptop or restore.`}
-                  className={`flex items-center gap-2 px-2.5 sm:px-3 py-1.5 rounded-xl text-[11px] font-mono font-medium border transition-all cursor-pointer ${
+                  onClick={() => { if (isRealAdmin) setShowBackupModal(true); }}
+                  title={isRealAdmin ? `Backup Status: ${timeLabel}. Click to download backup or restore.` : `Cloud Sync Status: ${timeLabel}`}
+                  className={`flex items-center gap-2 px-2.5 sm:px-3 py-1.5 rounded-xl text-[11px] font-mono font-medium border transition-all ${isRealAdmin ? 'cursor-pointer' : 'cursor-default'} ${
                     isStale
                       ? 'bg-rose-500/10 border-rose-500/30 text-rose-300 hover:bg-rose-500/20 shadow-sm shadow-rose-950'
                       : 'bg-emerald-500/10 border-emerald-500/20 text-emerald-300 hover:bg-emerald-500/20 hover:border-emerald-500/30'
@@ -187,21 +184,48 @@ export default function Header({ activeTab, onSelectTab, role, onRoleChange, onO
               </button>
             )}
 
-            {/* Role Switcher */}
-            <div className="flex items-center gap-1.5 bg-white/[0.04] hover:bg-white/[0.06] border border-white/[0.08] hover:border-white/[0.15] px-2.5 sm:px-3 py-1.5 rounded-xl text-xs transition-all">
-              <Shield className="w-3.5 h-3.5 text-sky-400" />
-              <span className="text-slate-400 hidden lg:inline font-medium">Role:</span>
-              <select
-                value={role}
-                onChange={e => handleRoleSelect(e.target.value)}
-                className="bg-transparent font-semibold text-slate-200 focus:outline-none cursor-pointer text-xs"
-              >
-                <option value="Admin / Owner" className="bg-[#0b1120] text-slate-200">👑 Admin / Owner</option>
-                <option value="Yug (Calling Executive)" className="bg-[#0b1120] text-slate-200">📱 Yug Calling Desk</option>
-                <option value="Telephonic Executive" className="bg-[#0b1120] text-slate-200">📞 Telephonic Desk (Simran)</option>
-                <option value="Marketing Executive" className="bg-[#0b1120] text-slate-200">🚗 Field Marketing (Bikram)</option>
-              </select>
-            </div>
+            {/* Role Switcher (Admin Only) / Locked User Badge (Staff) */}
+            {isRealAdmin ? (
+              <div className="flex items-center gap-1.5 bg-white/[0.04] hover:bg-white/[0.06] border border-white/[0.08] hover:border-white/[0.15] px-2.5 sm:px-3 py-1.5 rounded-xl text-xs transition-all">
+                <Shield className="w-3.5 h-3.5 text-sky-400" />
+                <span className="text-slate-400 hidden lg:inline font-medium">View:</span>
+                <select
+                  value={role}
+                  onChange={e => handleRoleSelect(e.target.value)}
+                  className="bg-transparent font-semibold text-slate-200 focus:outline-none cursor-pointer text-xs"
+                >
+                  <option value="Admin / Owner" className="bg-[#0b1120] text-slate-200">👑 Admin / Owner</option>
+                  <option value="Yug (Calling Executive)" className="bg-[#0b1120] text-slate-200">📱 Yug Calling Desk</option>
+                  <option value="Telephonic Executive" className="bg-[#0b1120] text-slate-200">📞 Telephonic Desk (Simran)</option>
+                  <option value="Marketing Executive" className="bg-[#0b1120] text-slate-200">🚗 Field Marketing</option>
+                </select>
+              </div>
+            ) : (
+              <div className="hidden sm:flex items-center gap-1.5 bg-white/[0.04] border border-white/[0.08] px-2.5 sm:px-3 py-1.5 rounded-xl text-xs">
+                <Shield className="w-3.5 h-3.5 text-emerald-400" />
+                <span className="font-semibold text-slate-200">{currentUser?.display_name || role}</span>
+              </div>
+            )}
+
+            {/* Security / Passwords Button */}
+            <button
+              onClick={() => setShowAccessModal(true)}
+              className="p-2 rounded-xl bg-white/[0.04] hover:bg-indigo-500/20 border border-white/[0.08] hover:border-indigo-500/40 text-indigo-300 hover:text-indigo-200 transition-all cursor-pointer flex items-center gap-1.5"
+              title={isRealAdmin ? 'Manage Staff Accounts, Passwords & Block Access' : 'Change My Password'}
+            >
+              <KeyRound className="w-4 h-4" />
+              <span className="hidden xl:inline text-xs font-bold">{isRealAdmin ? 'Access' : 'Password'}</span>
+            </button>
+
+            {/* Logout Button */}
+            <button
+              onClick={onLogout}
+              className="p-2 rounded-xl bg-white/[0.04] hover:bg-rose-500/20 border border-white/[0.08] hover:border-rose-500/40 text-rose-300 hover:text-rose-200 transition-all cursor-pointer flex items-center gap-1.5"
+              title="Sign out"
+            >
+              <LogOut className="w-4 h-4" />
+              <span className="hidden xl:inline text-xs font-bold">Logout</span>
+            </button>
 
             {/* Cache Flush / Refresh App */}
             <button
@@ -287,12 +311,22 @@ export default function Header({ activeTab, onSelectTab, role, onRoleChange, onO
       />
 
       {/* Backup & Laptop Recovery Center Modal */}
-      <BackupRecoveryModal
-        isOpen={showBackupModal}
-        onClose={() => setShowBackupModal(false)}
-        backupStatus={backupStatus}
-        onRefreshStatus={fetchBackupStatus}
-      />
+      {isRealAdmin && (
+        <BackupRecoveryModal
+          isOpen={showBackupModal}
+          onClose={() => setShowBackupModal(false)}
+          backupStatus={backupStatus}
+          onRefreshStatus={fetchBackupStatus}
+        />
+      )}
+
+      {/* Security & Access Control Modal */}
+      {showAccessModal && (
+        <AccessControlModal
+          currentUser={currentUser}
+          onClose={() => setShowAccessModal(false)}
+        />
+      )}
 
     </header>
   );

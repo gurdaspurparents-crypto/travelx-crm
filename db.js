@@ -46,6 +46,28 @@ async function initDb() {
   `);
 
   await dbRun(`
+    CREATE TABLE IF NOT EXISTS auth_config (
+      key TEXT PRIMARY KEY,
+      value TEXT NOT NULL,
+      updated_at TEXT NOT NULL
+    );
+  `);
+
+  await dbRun(`
+    CREATE TABLE IF NOT EXISTS crm_users (
+      id TEXT PRIMARY KEY,
+      username TEXT UNIQUE NOT NULL,
+      display_name TEXT NOT NULL,
+      role TEXT NOT NULL,
+      password_hash TEXT NOT NULL,
+      is_active INTEGER DEFAULT 1,
+      token_version INTEGER DEFAULT 1,
+      updated_at TEXT NOT NULL,
+      last_login_at TEXT
+    );
+  `);
+
+  await dbRun(`
     CREATE TABLE IF NOT EXISTS agents (
       id TEXT PRIMARY KEY,
       name TEXT NOT NULL,

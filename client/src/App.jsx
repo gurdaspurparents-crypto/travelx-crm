@@ -15,10 +15,21 @@ import Agent360Drawer from './components/Agent360Drawer';
 import EntryModals from './components/EntryModals';
 import ImportExcelModal from './components/ImportExcelModal';
 import ErrorBoundary from './components/ErrorBoundary';
+import LoginScreen from './components/LoginScreen';
+
+function defaultTabForRole(roleName) {
+  if (roleName === 'Marketing Executive') return 'visits';
+  if (roleName === 'Yug (Calling Executive)') return 'yug_desk';
+  if (roleName === 'Telephonic Executive') return 'calls';
+  return 'dashboard';
+}
 
 export default function App() {
+  const [authChecked, setAuthChecked] = useState(false);
+  const [currentUser, setCurrentUser] = useState(null);
+  const [authNotice, setAuthNotice] = useState('');
   const [activeTab, setActiveTab] = useState('dashboard');
-  const [role, setRole] = useState('Admin / Owner');
+  const [role, setRole] = useState('');
   
   // Drawer & Modal State
   const [selectedAgentId, setSelectedAgentId] = useState(null);
@@ -28,58 +39,88 @@ export default function App() {
   const [showImportExcel, setShowImportExcel] = useState(false);
   const [refreshKey, setRefreshKey] = useState(0);
 
-  // Permanent LocalStorage Session Retention (No repeated logins required)
+  // Server-side Session Verification (NO URL param or localStorage auto-login)
   useEffect(() => {
-    const urlParams = new URLSearchParams(window.location.search);
-    const rawRole = urlParams.get('role') || urlParams.get('mode') || '';
-    const roleParam = rawRole.toLowerCase().trim();
-    
-    if (roleParam === 'field' || roleParam === 'marketing' || roleParam === 'bikramjit' || roleParam === 'bikram') {
-      setRole('Marketing Executive');
-      setActiveTab('visits');
-      localStorage.setItem('travelx_crm_role', 'Marketing Executive');
-      localStorage.setItem('travelx_crm_tab', 'visits');
-    } else if (roleParam === 'yug' || roleParam === 'yug_calling') {
-      setRole('Yug (Calling Executive)');
-      setActiveTab('yug_desk');
-      localStorage.setItem('travelx_crm_role', 'Yug (Calling Executive)');
-      localStorage.setItem('travelx_crm_tab', 'yug_desk');
-    } else if (roleParam === 'telephonic' || roleParam === 'calling' || roleParam === 'simran') {
-      setRole('Telephonic Executive');
-      setActiveTab('calls');
-      localStorage.setItem('travelx_crm_role', 'Telephonic Executive');
-      localStorage.setItem('travelx_crm_tab', 'calls');
-    } else if (roleParam === 'admin' || roleParam === 'owner') {
-      setRole('Admin / Owner');
-      setActiveTab('dashboard');
-      localStorage.setItem('travelx_crm_role', 'Admin / Owner');
-      localStorage.setItem('travelx_crm_tab', 'dashboard');
-    } else {
-      const savedRole = localStorage.getItem('travelx_crm_role');
-      const savedTab = localStorage.getItem('travelx_crm_tab');
-      if (savedRole) {
-        setRole(savedRole);
-        if (savedTab) setActiveTab(savedTab);
-      }
+    // Immediately strip any legacy ?role=... or ?mode=... shortcuts from the URL bar
+    const url = new URL(window.location.href);
+    if (url.searchParams.has('role') || url.searchParams.has('mode')) {
+      url.searchParams.delete('role');
+      url.searchParams.delete('mode');
+      window.history.replaceState({}, document.title, url.pathname + url.search + url.hash);
     }
+    // Always wipe legacy unauthenticated role cache
+    localStorage.removeItem('travelx_crm_role');
+    localStorage.removeItem('travelx_crm_tab');
+
+    // Global 401 listener: immediately kick revoked/blocked users back to Login
+    const originalFetch = window.fetch.bind(window);
+    window.fetch = async (input, init) => {
+      const response = await originalFetch(input, init);
+      try {
+        const reqUrl = typeof input === 'string' ? input : (input?.url || '');
+        const isApiCall = reqUrl.startsWith('/api/') || reqUrl.includes('/api/');
+        const isAuthEndpoint = reqUrl.includes('/api/auth/login') || reqUrl.includes('/api/auth/me') || reqUrl.includes('/api/auth/logout') || reqUrl.includes('/api/auth/change-password');
+        if (response.status === 401 && isApiCall && !isAuthEndpoint) {
+          setCurrentUser(null);
+          setRole('');
+          setAuthNotice('Your session has ended or your access was revoked. Please sign in again.');
+        }
+      } catch (_) {}
+      return response;
+    };
+
+    (async () => {
+      try {
+        const res = await originalFetch('/api/auth/me', { cache: 'no-store' });
+        const json = await res.json().catch(() => ({}));
+        if (json.success && json.authenticated && json.user) {
+          setCurrentUser(json.user);
+          setRole(json.user.role);
+          setActiveTab(defaultTabForRole(json.user.role));
+        } else {
+          setCurrentUser(null);
+          setRole('');
+        }
+      } catch (_) {
+        setCurrentUser(null);
+        setRole('');
+      } finally {
+        setAuthChecked(true);
+      }
+    })();
+
+    return () => {
+      window.fetch = originalFetch;
+    };
   }, []);
 
+  const handleLoginSuccess = (user) => {
+    setAuthNotice('');
+    setCurrentUser(user);
+    setRole(user.role);
+    setActiveTab(defaultTabForRole(user.role));
+    setRefreshKey(k => k + 1);
+  };
+
+  const handleLogout = async () => {
+    try {
+      await fetch('/api/auth/logout', { method: 'POST' });
+    } catch (_) {}
+    localStorage.removeItem('travelx_crm_role');
+    localStorage.removeItem('travelx_crm_tab');
+    setCurrentUser(null);
+    setRole('');
+    setSelectedAgentId(null);
+    setModalType(null);
+    setShowImportExcel(false);
+    setAuthNotice('');
+  };
+
+  // Only Admin / Owner can preview other role views inside the UI
   const handleRoleChange = (newRole) => {
+    if (!currentUser || currentUser.role !== 'Admin / Owner') return;
     setRole(newRole);
-    localStorage.setItem('travelx_crm_role', newRole);
-    if (newRole === 'Marketing Executive') {
-      setActiveTab('visits');
-      localStorage.setItem('travelx_crm_tab', 'visits');
-    } else if (newRole === 'Yug (Calling Executive)') {
-      setActiveTab('yug_desk');
-      localStorage.setItem('travelx_crm_tab', 'yug_desk');
-    } else if (newRole === 'Telephonic Executive') {
-      setActiveTab('calls');
-      localStorage.setItem('travelx_crm_tab', 'calls');
-    } else {
-      setActiveTab('dashboard');
-      localStorage.setItem('travelx_crm_tab', 'dashboard');
-    }
+    setActiveTab(defaultTabForRole(newRole));
   };
 
   const handleNavigate = (tab, params = {}) => {
@@ -108,6 +149,23 @@ export default function App() {
     }
   };
 
+  if (!authChecked) {
+    return (
+      <div className="min-h-screen bg-[#070b14] text-slate-200 flex items-center justify-center font-sans">
+        <div className="text-center space-y-2">
+          <div className="text-xl font-extrabold tracking-widest text-white">
+            TRAVEL<span className="text-sky-400">X</span> CRM
+          </div>
+          <div className="text-xs text-slate-400">Checking security session...</div>
+        </div>
+      </div>
+    );
+  }
+
+  if (!currentUser) {
+    return <LoginScreen onLoginSuccess={handleLoginSuccess} notice={authNotice} />;
+  }
+
   return (
     <div className="min-h-screen bg-[#070b14] text-slate-100 flex flex-col font-sans selection:bg-sky-500/30 selection:text-white relative">
       {/* Ambient background light gradients */}
@@ -124,6 +182,8 @@ export default function App() {
           setActiveTab(tab);
         }}
         role={role}
+        currentUser={currentUser}
+        onLogout={handleLogout}
         onRoleChange={handleRoleChange}
         onOpenAgentDrawer={setSelectedAgentId}
         onOpenModal={handleOpenModal}

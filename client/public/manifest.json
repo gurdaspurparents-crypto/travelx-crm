@@ -1,12 +1,12 @@
 {
-  "name": "Travelx Marketing - Bikramjit",
-  "short_name": "Travelx Field",
-  "description": "Travelx Field Marketing & Agency Visit App for Bikramjit Singh",
-  "start_url": "/?role=bikramjit",
+  "name": "TravelX B2B CRM",
+  "short_name": "TravelX CRM",
+  "description": "TravelX Enterprise B2B Travel CRM & Operations Portal",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#0f172a",
-  "theme_color": "#d97706",
+  "theme_color": "#0ea5e9",
   "orientation": "portrait-primary",
   "icons": [
     {

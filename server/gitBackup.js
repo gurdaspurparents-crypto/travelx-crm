@@ -91,7 +91,8 @@ function exportAllData(db) {
       telephonic_calls: [],
       queries: [],
       field_trips: [],
-      deleted_entities: []
+      deleted_entities: [],
+      crm_users: []
     };
 
     const tables = [
@@ -100,7 +101,8 @@ function exportAllData(db) {
       { key: 'telephonic_calls', query: 'SELECT * FROM telephonic_calls' },
       { key: 'queries', query: 'SELECT * FROM queries' },
       { key: 'field_trips', query: 'SELECT * FROM field_trips' },
-      { key: 'deleted_entities', query: 'SELECT * FROM deleted_entities' }
+      { key: 'deleted_entities', query: 'SELECT * FROM deleted_entities' },
+      { key: 'crm_users', query: 'SELECT * FROM crm_users' }
     ];
 
     let done = 0;
@@ -196,6 +198,36 @@ async function applyDataToDb(data, dbRun, dbAll) {
          VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
         [ft.id, ft.trip_date, ft.executive_name, ft.start_meter_reading, ft.end_meter_reading, ft.start_time, ft.end_time, ft.start_location, ft.end_location, ft.total_km, ft.rate_per_km, ft.conveyance_amount, ft.status, ft.remarks, ft.created_at]
       );
+    }
+  }
+
+  // 6b. Restore CRM Users (hashed passwords & blocked status; newer updated_at wins)
+  if (Array.isArray(data.crm_users) && data.crm_users.length > 0) {
+    for (const u of data.crm_users) {
+      if (!u || !u.id || !u.username || !u.password_hash) continue;
+      try {
+        const existingRows = typeof dbAll === 'function'
+          ? await dbAll(`SELECT id, updated_at FROM crm_users WHERE id = ?`, [u.id]).catch(() => [])
+          : [];
+        const existing = existingRows[0];
+        if (!existing || (u.updated_at && (!existing.updated_at || u.updated_at > existing.updated_at))) {
+          await dbRun(
+            `INSERT OR REPLACE INTO crm_users (id, username, display_name, role, password_hash, is_active, token_version, updated_at, last_login_at)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+            [
+              u.id,
+              u.username,
+              u.display_name || u.username,
+              u.role || 'Marketing Executive',
+              u.password_hash,
+              u.is_active === undefined ? 1 : (Number(u.is_active) === 1 ? 1 : 0),
+              Number(u.token_version || 1),
+              u.updated_at || new Date().toISOString(),
+              u.last_login_at || null
+            ]
+          );
+        }
+      } catch (_) {}
     }
   }
 

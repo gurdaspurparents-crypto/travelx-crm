@@ -6,6 +6,7 @@ const multer = require('multer');
 const XLSX = require('xlsx');
 const { db, dbRun, dbAll, dbGet, initDb, seedDatabase, refreshAgentStage } = require('./db');
 const { restoreFromGitHub, scheduleBackup, backupToGitHub, getBackupStatus, exportAllData, applyDataToDb, syncLocalBackupFile } = require('./gitBackup');
+const { ensureAuthSchemaAndUsers, registerAuthRoutes } = require('./auth');
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -59,6 +60,23 @@ app.get('/', (req, res) => {
   res.send(`<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Travelx CRM</title></head><body style="background:#0f172a;color:#f8fafc;font-family:sans-serif;text-align:center;padding:50px"><h1>✈️ Travelx CRM</h1><p>Loading...</p></body></html>`);
 });
 
+// ==================== AUTHENTICATION & ACCESS CONTROL ====================
+// Public auth routes (/api/auth/login, /api/auth/logout, /api/auth/me) + Admin user management
+const { requireAuth, requireAdmin } = registerAuthRoutes(app, {
+  db,
+  dbRun,
+  dbAll,
+  dbGet,
+  syncLocalBackupFile,
+  scheduleBackup
+});
+
+// Protect EVERY subsequent /api/* route behind server-side session verification
+app.use('/api', (req, res, next) => {
+  if (req.path.startsWith('/auth/')) return next();
+  return requireAuth(req, res, next);
+});
+
 // ==================== AUTO BACKUP MANAGEMENT ENDPOINTS ====================
 
 // Check Backup Status
@@ -67,8 +85,8 @@ app.get('/api/backup/status', (req, res) => {
   res.json({ success: true, status });
 });
 
-// Download full database backup as JSON anytime
-app.get('/api/backup/download', async (req, res) => {
+// Download full database backup as JSON anytime (Admin only)
+app.get('/api/backup/download', requireAdmin, async (req, res) => {
   try {
     const data = await exportAllData(db);
     res.setHeader('Content-Type', 'application/json');
@@ -79,8 +97,8 @@ app.get('/api/backup/download', async (req, res) => {
   }
 });
 
-// Manually trigger immediate backup to GitHub & disk
-app.post('/api/backup/now', async (req, res) => {
+// Manually trigger immediate backup to GitHub & disk (Admin only)
+app.post('/api/backup/now', requireAdmin, async (req, res) => {
   try {
     const result = await backupToGitHub(db);
     res.json({ success: true, result });
@@ -89,8 +107,8 @@ app.post('/api/backup/now', async (req, res) => {
   }
 });
 
-// Manually trigger immediate restore from GitHub cloud backup
-app.post('/api/backup/restore', async (req, res) => {
+// Manually trigger immediate restore from GitHub cloud backup (Admin only)
+app.post('/api/backup/restore', requireAdmin, async (req, res) => {
   try {
     const success = await restoreFromGitHub(db, dbRun, dbAll);
     const data = await exportAllData(db);
@@ -109,8 +127,8 @@ app.post('/api/backup/restore', async (req, res) => {
   }
 });
 
-// Upload and restore database from a local laptop JSON backup file
-app.post('/api/backup/upload-restore', upload.single('backupFile'), async (req, res) => {
+// Upload and restore database from a local laptop JSON backup file (Admin only)
+app.post('/api/backup/upload-restore', requireAdmin, upload.single('backupFile'), async (req, res) => {
   try {
     let data = null;
     if (req.file) {
@@ -380,7 +398,7 @@ app.post('/api/agents/import', upload.single('file'), async (req, res) => {
 });
 
 // Clear all database agents
-app.post('/api/agents/clear', async (req, res) => {
+app.post('/api/agents/clear', requireAdmin, async (req, res) => {
   try {
     await dbRun(`DELETE FROM queries`);
     await dbRun(`DELETE FROM telephonic_calls`);
@@ -1331,7 +1349,7 @@ app.post('/api/field-trips/end/:id', async (req, res) => {
   }
 });
 
-app.delete('/api/field-trips/clear-all', async (req, res) => {
+app.delete('/api/field-trips/clear-all', requireAdmin, async (req, res) => {
   try {
     await dbRun(`DELETE FROM field_trips`);
     if (typeof syncLocalBackupFile === 'function') {
@@ -1371,7 +1389,7 @@ app.put('/api/field-trips/:id', async (req, res) => {
   }
 });
 
-app.delete('/api/field-trips/:id', async (req, res) => {
+app.delete('/api/field-trips/:id', requireAdmin, async (req, res) => {
   try {
     const rawId = req.params.id;
     const cleanId = String(rawId || '').trim();
@@ -2741,6 +2759,8 @@ async function startServer() {
       if (typeof seedDatabase === 'function') await seedDatabase();
     }
     console.log('[Startup] 3. Database successfully initialized & protected.');
+    await ensureAuthSchemaAndUsers(dbRun, dbGet);
+    console.log('[Startup] 4. Authentication & access control ready (bikram account disabled).');
 
     app.listen(PORT, '0.0.0.0', () => {
       console.log(`Travelx CRM Backend running on port ${PORT}`);
