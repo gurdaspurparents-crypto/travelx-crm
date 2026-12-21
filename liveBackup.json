@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-21T09:55:19.805Z",
+  "backed_up_at": "2026-12-21T10:01:23.146Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -5711,6 +5711,20 @@
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-12-17",
+      "payment_terms": "Not Discussed"
+    },
+    {
+      "id": "AGT-2122",
+      "name": "JOSEPH GILL",
+      "company_name": "CSC CENTRE",
+      "mobile": "783138793",
+      "city": "BATALA BYEPASS",
+      "area": "BATALA BYEPASS",
+      "agent_type": "Retail Travel Agent",
+      "stage": "Inactive",
+      "assigned_marketing_exec": "Bikramjit Singh",
+      "assigned_telephonic_exec": "Simranjit Kaur",
+      "created_at": "2026-12-21",
       "payment_terms": "Not Discussed"
     }
   ],
