@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-21T07:25:19.789Z",
+  "backed_up_at": "2026-12-21T07:40:04.814Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -88423,13 +88423,13 @@
       "quoted_amount": 0,
       "handling_employee": "Simranjit Kaur",
       "followup_date": "2026-12-19",
-      "status": "New",
+      "status": "Rejected",
       "booking_date": null,
       "booking_value": 0,
       "booking_ref_no": null,
       "closing_employee": null,
-      "rejection_reason": null,
-      "rejection_remarks": null
+      "rejection_reason": "Competitor Rate",
+      "rejection_remarks": ""
     },
     {
       "id": "QRY-6007",
@@ -88697,6 +88697,26 @@
       "agent_id": "AGT-1107",
       "product": "International Flight",
       "query_details": "atq-mxp",
+      "travel_date": "2027-01-05",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-22",
+      "status": "New",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": null,
+      "rejection_remarks": null
+    },
+    {
+      "id": "QRY-6022",
+      "query_date": "2026-12-21",
+      "agent_id": "AGT-1491",
+      "product": "International Flight",
+      "query_details": "atq-del",
       "travel_date": "2027-01-05",
       "pax_details": "2 Adults",
       "estimated_value": 0,
