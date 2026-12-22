@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-22T06:44:04.865Z",
+  "backed_up_at": "2026-12-22T06:58:56.070Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -89069,6 +89069,26 @@
       "id": "QRY-6043",
       "query_date": "2026-12-22",
       "agent_id": "AGT-2043",
+      "product": "International Flight",
+      "query_details": "shj-atq",
+      "travel_date": "2027-01-06",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-23",
+      "status": "New",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": null,
+      "rejection_remarks": null
+    },
+    {
+      "id": "QRY-6044",
+      "query_date": "2026-12-22",
+      "agent_id": "AGT-1038",
       "product": "International Flight",
       "query_details": "shj-atq",
       "travel_date": "2027-01-06",
