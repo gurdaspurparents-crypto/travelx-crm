@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-22T10:57:43.150Z",
+  "backed_up_at": "2026-12-22T11:09:19.980Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -5105,7 +5105,7 @@
       "city": "gharota",
       "area": "gharota",
       "agent_type": "Retail Travel Agent",
-      "stage": "Dormant",
+      "stage": "Active",
       "assigned_marketing_exec": "Bikramjit Singh",
       "assigned_telephonic_exec": "Simranjit Kaur",
       "created_at": "2026-10-16",
@@ -89297,11 +89297,11 @@
       "quoted_amount": 0,
       "handling_employee": "Simranjit Kaur",
       "followup_date": "2026-12-23",
-      "status": "New",
-      "booking_date": null,
-      "booking_value": 0,
-      "booking_ref_no": null,
-      "closing_employee": null,
+      "status": "Converted",
+      "booking_date": "2026-12-22",
+      "booking_value": 1,
+      "booking_ref_no": "1",
+      "closing_employee": "Simranjit Kaur",
       "rejection_reason": null,
       "rejection_remarks": null
     }
