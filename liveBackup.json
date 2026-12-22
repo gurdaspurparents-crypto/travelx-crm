@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-22T12:00:22.663Z",
+  "backed_up_at": "2026-12-22T12:00:38.739Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -89404,6 +89404,26 @@
       "closing_employee": null,
       "rejection_reason": null,
       "rejection_remarks": null
+    },
+    {
+      "id": "QRY-6066",
+      "query_date": "2026-12-22",
+      "agent_id": "AGT-1148",
+      "product": "International Flight",
+      "query_details": "ZAG-DEL",
+      "travel_date": "2027-01-06",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-23",
+      "status": "New",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": null,
+      "rejection_remarks": null
     }
   ],
   "field_trips": [
@@ -91581,6 +91601,11 @@
       "id": "QRY-6064",
       "entity_type": "query",
       "deleted_at": "2026-12-22 11:53:56"
+    },
+    {
+      "id": "QRY-6065",
+      "entity_type": "query",
+      "deleted_at": "2026-12-22 12:00:28"
     }
   ]
 }
