@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-22T11:26:15.441Z",
+  "backed_up_at": "2026-12-22T11:26:28.238Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -89326,26 +89326,6 @@
       "rejection_remarks": null
     },
     {
-      "id": "QRY-6059",
-      "query_date": "2026-12-22",
-      "agent_id": "AGT-2106",
-      "product": "International Flight",
-      "query_details": "shj-atq",
-      "travel_date": "2027-01-06",
-      "pax_details": "2 Adults",
-      "estimated_value": 0,
-      "quoted_amount": 0,
-      "handling_employee": "Simranjit Kaur",
-      "followup_date": "2026-12-23",
-      "status": "New",
-      "booking_date": null,
-      "booking_value": 0,
-      "booking_ref_no": null,
-      "closing_employee": null,
-      "rejection_reason": null,
-      "rejection_remarks": null
-    },
-    {
       "id": "QRY-6060",
       "query_date": "2026-12-22",
       "agent_id": "AGT-2106",
@@ -91526,6 +91506,11 @@
       "id": "QRY-6053",
       "entity_type": "query",
       "deleted_at": "2026-12-22 09:55:32"
+    },
+    {
+      "id": "QRY-6059",
+      "entity_type": "query",
+      "deleted_at": "2026-12-22 11:26:17"
     }
   ]
 }
