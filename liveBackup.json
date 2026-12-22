@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-21T12:25:19.822Z",
+  "backed_up_at": "2026-12-22T05:06:15.643Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -88726,26 +88726,6 @@
       "rejection_remarks": null
     },
     {
-      "id": "QRY-6022",
-      "query_date": "2026-12-21",
-      "agent_id": "AGT-1491",
-      "product": "International Flight",
-      "query_details": "atq-dxb",
-      "travel_date": "2027-01-05",
-      "pax_details": "2 Adults",
-      "estimated_value": 0,
-      "quoted_amount": 0,
-      "handling_employee": "Simranjit Kaur",
-      "followup_date": "2026-12-22",
-      "status": "New",
-      "booking_date": null,
-      "booking_value": 0,
-      "booking_ref_no": null,
-      "closing_employee": null,
-      "rejection_reason": null,
-      "rejection_remarks": null
-    },
-    {
       "id": "QRY-6023",
       "query_date": "2026-12-21",
       "agent_id": "AGT-1491",
@@ -88797,13 +88777,13 @@
       "quoted_amount": 0,
       "handling_employee": "Simranjit Kaur",
       "followup_date": "2026-12-22",
-      "status": "New",
+      "status": "Rejected",
       "booking_date": null,
       "booking_value": 0,
       "booking_ref_no": null,
       "closing_employee": null,
-      "rejection_reason": null,
-      "rejection_remarks": null
+      "rejection_reason": "Competitor Rate",
+      "rejection_remarks": ""
     },
     {
       "id": "QRY-6026",
@@ -88917,13 +88897,13 @@
       "quoted_amount": 0,
       "handling_employee": "Simranjit Kaur",
       "followup_date": "2026-12-22",
-      "status": "New",
+      "status": "Rejected",
       "booking_date": null,
       "booking_value": 0,
       "booking_ref_no": null,
       "closing_employee": null,
-      "rejection_reason": null,
-      "rejection_remarks": null
+      "rejection_reason": "Competitor Rate",
+      "rejection_remarks": ""
     },
     {
       "id": "QRY-6034",
@@ -88937,6 +88917,26 @@
       "quoted_amount": 0,
       "handling_employee": "Simranjit Kaur",
       "followup_date": "2026-12-22",
+      "status": "Rejected",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": "Competitor Rate",
+      "rejection_remarks": ""
+    },
+    {
+      "id": "QRY-6035",
+      "query_date": "2026-12-22",
+      "agent_id": "AGT-2006",
+      "product": "International Flight",
+      "query_details": "kwi-del",
+      "travel_date": "2027-01-06",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-23",
       "status": "New",
       "booking_date": null,
       "booking_value": 0,
