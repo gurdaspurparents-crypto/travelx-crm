@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-22T12:13:37.033Z",
+  "backed_up_at": "2026-12-23T07:07:32.672Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -89386,26 +89386,6 @@
       "rejection_remarks": null
     },
     {
-      "id": "QRY-6064",
-      "query_date": "2026-12-22",
-      "agent_id": "AGT-1038",
-      "product": "International Flight",
-      "query_details": "SHJ-ATQ",
-      "travel_date": "2027-01-06",
-      "pax_details": "2 Adults",
-      "estimated_value": 0,
-      "quoted_amount": 0,
-      "handling_employee": "Simranjit Kaur",
-      "followup_date": "2026-12-23",
-      "status": "New",
-      "booking_date": null,
-      "booking_value": 0,
-      "booking_ref_no": null,
-      "closing_employee": null,
-      "rejection_reason": null,
-      "rejection_remarks": null
-    },
-    {
       "id": "QRY-6066",
       "query_date": "2026-12-22",
       "agent_id": "AGT-1148",
@@ -91626,6 +91606,52 @@
       "id": "QRY-6065",
       "entity_type": "query",
       "deleted_at": "2026-12-22 12:00:28"
+    }
+  ],
+  "crm_users": [
+    {
+      "id": "admin",
+      "username": "admin",
+      "display_name": "Owner / Admin",
+      "role": "Admin / Owner",
+      "password_hash": "scrypt:83490438ddfd8e13521aa46d6d3107b6:591c33cfc588d54ddb3331c43682a73afcf403d55ef0284e7a2af15bec5b46f44e56a8f9fba6d72acc69697783cfcf9a3fb31ea0f2c00dbbd8f25934a8641045",
+      "is_active": 1,
+      "token_version": 1,
+      "updated_at": "2026-12-23T06:37:31.595Z",
+      "last_login_at": null
+    },
+    {
+      "id": "simran",
+      "username": "simran",
+      "display_name": "Simranjit Kaur",
+      "role": "Telephonic Executive",
+      "password_hash": "scrypt:d80c95c878d897dd35946d4cfbd369b1:9a06e051db507bc2c8cc84d10a8eb684388a3811c144bce71c25916641e62ae7876cc28275c5179807c14ac58fdb67f236ea843e015c830731d3e86c18935374",
+      "is_active": 1,
+      "token_version": 1,
+      "updated_at": "2026-12-23T06:37:31.595Z",
+      "last_login_at": null
+    },
+    {
+      "id": "yug",
+      "username": "yug",
+      "display_name": "Yug",
+      "role": "Yug (Calling Executive)",
+      "password_hash": "scrypt:ac49310a6eba4d750187a7b7fba9ec2f:470ce0cf853421bcb008f73a2ff2d28e437e43fa94854073a14112453d03db466f4a72fcd34c0870e663a9b12200dbd4724708c28f46f7688f6c556214ad8929",
+      "is_active": 1,
+      "token_version": 1,
+      "updated_at": "2026-12-23T06:37:31.595Z",
+      "last_login_at": null
+    },
+    {
+      "id": "bikram",
+      "username": "bikram",
+      "display_name": "Bikramjit Singh (Blocked)",
+      "role": "Marketing Executive",
+      "password_hash": "scrypt:6e35ae0b2f94601587ac53cc17243abe:8190099c72e3c14c0c2e9e2044f41a6aa849dde8ad007cfef1a285b2fe9e09e867d67b8a6c02bd6deb3e5411360f0799296426c47470672f5f696c2837d6b59c",
+      "is_active": 0,
+      "token_version": 1,
+      "updated_at": "2026-12-23T06:37:31.595Z",
+      "last_login_at": null
     }
   ]
 }
