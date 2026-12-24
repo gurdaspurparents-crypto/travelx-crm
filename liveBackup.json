@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-23T07:07:32.672Z",
+  "backed_up_at": "2026-12-24T11:57:43.896Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -89424,6 +89424,26 @@
       "closing_employee": null,
       "rejection_reason": null,
       "rejection_remarks": null
+    },
+    {
+      "id": "QRY-6068",
+      "query_date": "2026-12-24",
+      "agent_id": "AGT-1288",
+      "product": "International Flight",
+      "query_details": "BAH-AIP",
+      "travel_date": "2027-01-08",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-25",
+      "status": "New",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": null,
+      "rejection_remarks": null
     }
   ],
   "field_trips": [
@@ -91618,7 +91638,7 @@
       "is_active": 1,
       "token_version": 1,
       "updated_at": "2026-12-23T06:37:31.595Z",
-      "last_login_at": null
+      "last_login_at": "2026-12-24T11:57:36.733Z"
     },
     {
       "id": "simran",
@@ -91629,7 +91649,7 @@
       "is_active": 1,
       "token_version": 1,
       "updated_at": "2026-12-23T06:37:31.595Z",
-      "last_login_at": null
+      "last_login_at": "2026-12-24T11:57:03.132Z"
     },
     {
       "id": "yug",
