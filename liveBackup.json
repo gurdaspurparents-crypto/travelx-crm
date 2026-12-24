@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-24T11:58:59.455Z",
+  "backed_up_at": "2026-12-24T11:59:19.021Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -89491,6 +89491,26 @@
       "agent_id": "AGT-1915",
       "product": "International Flight",
       "query_details": "DEL-LHR",
+      "travel_date": "2027-01-08",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-25",
+      "status": "New",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": null,
+      "rejection_remarks": null
+    },
+    {
+      "id": "QRY-6073",
+      "query_date": "2026-12-24",
+      "agent_id": "AGT-1981",
+      "product": "International Flight",
+      "query_details": "DEL-JED",
       "travel_date": "2027-01-08",
       "pax_details": "2 Adults",
       "estimated_value": 0,
