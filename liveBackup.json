@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-29T12:09:51.248Z",
+  "backed_up_at": "2026-12-30T04:59:18.862Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -89677,6 +89677,26 @@
       "quoted_amount": 0,
       "handling_employee": "Simranjit Kaur",
       "followup_date": "2026-12-30",
+      "status": "Rejected",
+      "booking_date": null,
+      "booking_value": 0,
+      "booking_ref_no": null,
+      "closing_employee": null,
+      "rejection_reason": "Competitor Rate",
+      "rejection_remarks": ""
+    },
+    {
+      "id": "QRY-6084",
+      "query_date": "2026-12-30",
+      "agent_id": "AGT-1119",
+      "product": "International Flight",
+      "query_details": "YVR-DEL-YVR",
+      "travel_date": "2027-01-14",
+      "pax_details": "2 Adults",
+      "estimated_value": 0,
+      "quoted_amount": 0,
+      "handling_employee": "Simranjit Kaur",
+      "followup_date": "2026-12-31",
       "status": "New",
       "booking_date": null,
       "booking_value": 0,
@@ -91904,7 +91924,7 @@
       "is_active": 1,
       "token_version": 1,
       "updated_at": "2026-12-23T06:37:31.595Z",
-      "last_login_at": "2026-12-29T04:42:28.916Z"
+      "last_login_at": "2026-12-30T04:58:25.408Z"
     },
     {
       "id": "yug",
