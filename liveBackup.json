@@ -1,5 +1,5 @@
 {
-  "backed_up_at": "2026-12-30T12:21:48.549Z",
+  "backed_up_at": "2026-12-31T05:10:31.565Z",
   "agents": [
     {
       "id": "AGT-1008",
@@ -89697,13 +89697,13 @@
       "quoted_amount": 0,
       "handling_employee": "Simranjit Kaur",
       "followup_date": "2026-12-31",
-      "status": "New",
+      "status": "Rejected",
       "booking_date": null,
       "booking_value": 0,
       "booking_ref_no": null,
       "closing_employee": null,
-      "rejection_reason": null,
-      "rejection_remarks": null
+      "rejection_reason": "Competitor Rate",
+      "rejection_remarks": ""
     },
     {
       "id": "QRY-6085",
@@ -89717,13 +89717,13 @@
       "quoted_amount": 0,
       "handling_employee": "Simranjit Kaur",
       "followup_date": "2026-12-31",
-      "status": "New",
+      "status": "Rejected",
       "booking_date": null,
       "booking_value": 0,
       "booking_ref_no": null,
       "closing_employee": null,
-      "rejection_reason": null,
-      "rejection_remarks": null
+      "rejection_reason": "Competitor Rate",
+      "rejection_remarks": ""
     },
     {
       "id": "QRY-6086",
@@ -91964,7 +91964,7 @@
       "is_active": 1,
       "token_version": 1,
       "updated_at": "2026-12-23T06:37:31.595Z",
-      "last_login_at": "2026-12-30T04:58:25.408Z"
+      "last_login_at": "2026-12-31T04:40:44.668Z"
     },
     {
       "id": "yug",
